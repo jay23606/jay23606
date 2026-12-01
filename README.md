@@ -1,117 +1,118 @@
 ## Open source contributions
 
 <!-- contributions:start -->
-**949 merged pull requests** across **513 repositories**. Most starred: [nodejs/node](https://github.com/nodejs/node) · ★ 124,081, [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) · ★ 49,665, [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) · ★ 42,359, [koalaman/shellcheck](https://github.com/koalaman/shellcheck) · ★ 40,409, [NervJS/taro](https://github.com/NervJS/taro) · ★ 37,765.
+**958 merged pull requests** across **518 repositories**. Most starred: [nodejs/node](https://github.com/nodejs/node) · ★ 124,113, [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) · ★ 49,665, [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) · ★ 42,378, [koalaman/shellcheck](https://github.com/koalaman/shellcheck) · ★ 40,411, [NervJS/taro](https://github.com/NervJS/taro) · ★ 37,764.
 
 <details>
-<summary>Show all 513 repositories</summary>
+<summary>Show all 518 repositories</summary>
 
 | Repository | Pull request |
 | --- | --- |
-| [nodejs/node](https://github.com/nodejs/node) · ★ 124,081 | [#67242](https://github.com/nodejs/node/pull/67242) |
+| [nodejs/node](https://github.com/nodejs/node) · ★ 124,113 | [#67242](https://github.com/nodejs/node/pull/67242) |
 | [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) · ★ 49,665 | [#4128](https://github.com/bigskysoftware/htmx/pull/4128) |
-| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) · ★ 42,359 | [#1615](https://github.com/lfnovo/open-notebook/pull/1615) |
-| [koalaman/shellcheck](https://github.com/koalaman/shellcheck) · ★ 40,409 | [#3561](https://github.com/koalaman/shellcheck/pull/3561) |
-| [NervJS/taro](https://github.com/NervJS/taro) · ★ 37,765 | [#19629](https://github.com/NervJS/taro/pull/19629) |
-| [restic/restic](https://github.com/restic/restic) · ★ 37,583 | [#22111](https://github.com/restic/restic/pull/22111) |
-| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) · ★ 32,994 | [#1122](https://github.com/tirth8205/code-review-graph/pull/1122), [#1124](https://github.com/tirth8205/code-review-graph/pull/1124), [#1112](https://github.com/tirth8205/code-review-graph/pull/1112) |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) · ★ 16,774 | [#4922](https://github.com/The-PR-Agent/pr-agent/pull/4922), [#4746](https://github.com/The-PR-Agent/pr-agent/pull/4746), [#4198](https://github.com/The-PR-Agent/pr-agent/pull/4198) |
-| [scipy/scipy](https://github.com/scipy/scipy) · ★ 15,270 | [#26846](https://github.com/scipy/scipy/pull/26846) |
-| [89luca89/distrobox](https://github.com/89luca89/distrobox) · ★ 13,146 | [#2264](https://github.com/89luca89/distrobox/pull/2264) |
-| [webpro-nl/knip](https://github.com/webpro-nl/knip) · ★ 12,756 | [#2218](https://github.com/webpro-nl/knip/pull/2218) |
-| [sqlalchemy/sqlalchemy](https://github.com/sqlalchemy/sqlalchemy) · ★ 12,314 | [#13669](https://github.com/sqlalchemy/sqlalchemy/pull/13669) |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) · ★ 12,047 | [#1084](https://github.com/erkamyaman/rust-anything/pull/1084), [#866](https://github.com/erkamyaman/rust-anything/pull/866), [#865](https://github.com/erkamyaman/rust-anything/pull/865), [#863](https://github.com/erkamyaman/rust-anything/pull/863), [#868](https://github.com/erkamyaman/rust-anything/pull/868), [#864](https://github.com/erkamyaman/rust-anything/pull/864), [#861](https://github.com/erkamyaman/rust-anything/pull/861) |
-| [robotframework/robotframework](https://github.com/robotframework/robotframework) · ★ 12,002 | [#5824](https://github.com/robotframework/robotframework/pull/5824) |
-| [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) · ★ 10,982 | [#3191](https://github.com/MakazhanAlpamys/Soup/pull/3191) |
+| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) · ★ 42,378 | [#1615](https://github.com/lfnovo/open-notebook/pull/1615) |
+| [koalaman/shellcheck](https://github.com/koalaman/shellcheck) · ★ 40,411 | [#3561](https://github.com/koalaman/shellcheck/pull/3561) |
+| [NervJS/taro](https://github.com/NervJS/taro) · ★ 37,764 | [#19629](https://github.com/NervJS/taro/pull/19629) |
+| [restic/restic](https://github.com/restic/restic) · ★ 37,606 | [#22111](https://github.com/restic/restic/pull/22111) |
+| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) · ★ 33,006 | [#1122](https://github.com/tirth8205/code-review-graph/pull/1122), [#1124](https://github.com/tirth8205/code-review-graph/pull/1124), [#1112](https://github.com/tirth8205/code-review-graph/pull/1112) |
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) · ★ 16,786 | [#4922](https://github.com/The-PR-Agent/pr-agent/pull/4922), [#4746](https://github.com/The-PR-Agent/pr-agent/pull/4746), [#4198](https://github.com/The-PR-Agent/pr-agent/pull/4198) |
+| [scipy/scipy](https://github.com/scipy/scipy) · ★ 15,271 | [#26846](https://github.com/scipy/scipy/pull/26846) |
+| [89luca89/distrobox](https://github.com/89luca89/distrobox) · ★ 13,147 | [#2264](https://github.com/89luca89/distrobox/pull/2264) |
+| [webpro-nl/knip](https://github.com/webpro-nl/knip) · ★ 12,758 | [#2218](https://github.com/webpro-nl/knip/pull/2218) |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) · ★ 12,384 | [#1084](https://github.com/erkamyaman/rust-anything/pull/1084), [#866](https://github.com/erkamyaman/rust-anything/pull/866), [#865](https://github.com/erkamyaman/rust-anything/pull/865), [#863](https://github.com/erkamyaman/rust-anything/pull/863), [#868](https://github.com/erkamyaman/rust-anything/pull/868), [#864](https://github.com/erkamyaman/rust-anything/pull/864), [#861](https://github.com/erkamyaman/rust-anything/pull/861) |
+| [sqlalchemy/sqlalchemy](https://github.com/sqlalchemy/sqlalchemy) · ★ 12,315 | [#13669](https://github.com/sqlalchemy/sqlalchemy/pull/13669) |
+| [robotframework/robotframework](https://github.com/robotframework/robotframework) · ★ 12,003 | [#5824](https://github.com/robotframework/robotframework/pull/5824) |
+| [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) · ★ 10,990 | [#3191](https://github.com/MakazhanAlpamys/Soup/pull/3191) |
 | [unoplatform/uno](https://github.com/unoplatform/uno) · ★ 10,138 | [#26458](https://github.com/unoplatform/uno/pull/26458) |
-| [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) · ★ 9,697 | [#9231](https://github.com/LearningCircuit/local-deep-research/pull/9231) |
-| [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk) · ★ 9,229 | [#28483](https://github.com/azerothcore/azerothcore-wotlk/pull/28483) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) · ★ 9,019 | [#2229](https://github.com/mvschwarz/openrig/pull/2229) |
-| [cakephp/cakephp](https://github.com/cakephp/cakephp) · ★ 8,797 | [#19818](https://github.com/cakephp/cakephp/pull/19818) |
-| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) · ★ 8,400 | [#4287](https://github.com/repowise-dev/repowise/pull/4287) |
+| [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) · ★ 9,704 | [#9231](https://github.com/LearningCircuit/local-deep-research/pull/9231) |
+| [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk) · ★ 9,232 | [#28483](https://github.com/azerothcore/azerothcore-wotlk/pull/28483) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) · ★ 9,020 | [#2229](https://github.com/mvschwarz/openrig/pull/2229) |
+| [cakephp/cakephp](https://github.com/cakephp/cakephp) · ★ 8,798 | [#19818](https://github.com/cakephp/cakephp/pull/19818) |
+| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) · ★ 8,416 | [#4287](https://github.com/repowise-dev/repowise/pull/4287) |
 | [FullHuman/purgecss](https://github.com/FullHuman/purgecss) · ★ 8,052 | [#1504](https://github.com/FullHuman/purgecss/pull/1504), [#1500](https://github.com/FullHuman/purgecss/pull/1500) |
 | [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) · ★ 7,335 | [#4356](https://github.com/telepresenceio/telepresence/pull/4356) |
-| [kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) · ★ 7,255 | [#19541](https://github.com/kubevirt/kubevirt/pull/19541) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) · ★ 5,970 | [#1228](https://github.com/Tencent/teamai-cli/pull/1228) |
+| [kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) · ★ 7,259 | [#19541](https://github.com/kubevirt/kubevirt/pull/19541) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) · ★ 5,986 | [#1228](https://github.com/Tencent/teamai-cli/pull/1228) |
 | [vimeo/psalm](https://github.com/vimeo/psalm) · ★ 5,936 | [#15212](https://github.com/vimeo/psalm/pull/15212), [#13763](https://github.com/vimeo/psalm/pull/13763) |
-| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) · ★ 5,621 | [#4177](https://github.com/melgarafael/DeskcommCRM/pull/4177) |
-| [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis) · ★ 5,579 | [#1051](https://github.com/TabularisDB/tabularis/pull/1051), [#1047](https://github.com/TabularisDB/tabularis/pull/1047) |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) · ★ 5,629 | [#4177](https://github.com/melgarafael/DeskcommCRM/pull/4177) |
+| [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis) · ★ 5,585 | [#1051](https://github.com/TabularisDB/tabularis/pull/1051), [#1047](https://github.com/TabularisDB/tabularis/pull/1047) |
 | [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) · ★ 5,418 | [#1396](https://github.com/modelcontextprotocol/go-sdk/pull/1396) |
 | [apache/maven](https://github.com/apache/maven) · ★ 5,389 | [#13898](https://github.com/apache/maven/pull/13898), [#13890](https://github.com/apache/maven/pull/13890) |
 | [orneryd/ui-grid](https://github.com/orneryd/ui-grid) · ★ 5,383 | [#7406](https://github.com/orneryd/ui-grid/pull/7406), [#7401](https://github.com/orneryd/ui-grid/pull/7401) |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) · ★ 5,211 | [#3904](https://github.com/microsoft/PyRIT/pull/3904), [#3968](https://github.com/microsoft/PyRIT/pull/3968), [#3938](https://github.com/microsoft/PyRIT/pull/3938) |
-| [unchihugo/FluentFlyout](https://github.com/unchihugo/FluentFlyout) · ★ 4,993 | [#1301](https://github.com/unchihugo/FluentFlyout/pull/1301) |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) · ★ 5,230 | [#3904](https://github.com/microsoft/PyRIT/pull/3904), [#3968](https://github.com/microsoft/PyRIT/pull/3968), [#3938](https://github.com/microsoft/PyRIT/pull/3938) |
+| [unchihugo/FluentFlyout](https://github.com/unchihugo/FluentFlyout) · ★ 5,002 | [#1301](https://github.com/unchihugo/FluentFlyout/pull/1301) |
 | [microsoft/fluentui-blazor](https://github.com/microsoft/fluentui-blazor) · ★ 4,862 | [#5606](https://github.com/microsoft/fluentui-blazor/pull/5606), [#5605](https://github.com/microsoft/fluentui-blazor/pull/5605) |
 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) · ★ 4,763 | [#3651](https://github.com/CorsixTH/CorsixTH/pull/3651) |
-| [dagucloud/dagu](https://github.com/dagucloud/dagu) · ★ 4,725 | [#3536](https://github.com/dagucloud/dagu/pull/3536) |
-| [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) · ★ 4,092 | [#1367](https://github.com/open-wanderer/wanderer/pull/1367) |
+| [dagucloud/dagu](https://github.com/dagucloud/dagu) · ★ 4,728 | [#3536](https://github.com/dagucloud/dagu/pull/3536) |
+| [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) · ★ 4,094 | [#1367](https://github.com/open-wanderer/wanderer/pull/1367) |
 | [corazawaf/coraza](https://github.com/corazawaf/coraza) · ★ 4,072 | [#1742](https://github.com/corazawaf/coraza/pull/1742) |
-| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) · ★ 3,950 | [#738](https://github.com/WhiteTowerAI/ohmygame/pull/738) |
+| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) · ★ 3,990 | [#738](https://github.com/WhiteTowerAI/ohmygame/pull/738) |
 | [fortio/fortio](https://github.com/fortio/fortio) · ★ 3,739 | [#1186](https://github.com/fortio/fortio/pull/1186), [#1174](https://github.com/fortio/fortio/pull/1174) |
-| [chrisvel/tududi](https://github.com/chrisvel/tududi) · ★ 3,593 | [#2139](https://github.com/chrisvel/tududi/pull/2139), [#1886](https://github.com/chrisvel/tududi/pull/1886) |
+| [chrisvel/tududi](https://github.com/chrisvel/tududi) · ★ 3,595 | [#2139](https://github.com/chrisvel/tududi/pull/2139), [#1886](https://github.com/chrisvel/tududi/pull/1886) |
 | [nutsdb/nutsdb](https://github.com/nutsdb/nutsdb) · ★ 3,588 | [#705](https://github.com/nutsdb/nutsdb/pull/705) |
 | [neomjs/neo](https://github.com/neomjs/neo) · ★ 3,308 | [#20914](https://github.com/neomjs/neo/pull/20914) |
-| [software-mansion/argent](https://github.com/software-mansion/argent) · ★ 3,273 | [#1776](https://github.com/software-mansion/argent/pull/1776), [#1602](https://github.com/software-mansion/argent/pull/1602) |
-| [MALSync/MALSync](https://github.com/MALSync/MALSync) · ★ 3,044 | [#4306](https://github.com/MALSync/MALSync/pull/4306) |
-| [stan-dev/stan](https://github.com/stan-dev/stan) · ★ 2,789 | [#3460](https://github.com/stan-dev/stan/pull/3460) |
-| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) · ★ 2,711 | [#4482](https://github.com/CrossGL/crosstl/pull/4482), [#4476](https://github.com/CrossGL/crosstl/pull/4476), [#4477](https://github.com/CrossGL/crosstl/pull/4477) |
+| [software-mansion/argent](https://github.com/software-mansion/argent) · ★ 3,277 | [#1776](https://github.com/software-mansion/argent/pull/1776), [#1602](https://github.com/software-mansion/argent/pull/1602) |
+| [MALSync/MALSync](https://github.com/MALSync/MALSync) · ★ 3,046 | [#4306](https://github.com/MALSync/MALSync/pull/4306) |
+| [stan-dev/stan](https://github.com/stan-dev/stan) · ★ 2,790 | [#3460](https://github.com/stan-dev/stan/pull/3460) |
 | [kevinchappell/formBuilder](https://github.com/kevinchappell/formBuilder) · ★ 2,708 | [#1679](https://github.com/kevinchappell/formBuilder/pull/1679), [#1677](https://github.com/kevinchappell/formBuilder/pull/1677) |
-| [ueberdosis/hocuspocus](https://github.com/ueberdosis/hocuspocus) · ★ 2,679 | [#1213](https://github.com/ueberdosis/hocuspocus/pull/1213) |
-| [algesten/ureq](https://github.com/algesten/ureq) · ★ 2,240 | [#1223](https://github.com/algesten/ureq/pull/1223) |
-| [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) · ★ 2,173 | [#2047](https://github.com/doobidoo/mcp-memory-service/pull/2047) |
-| [mezonai/mezon](https://github.com/mezonai/mezon) · ★ 2,032 | [#14217](https://github.com/mezonai/mezon/pull/14217) |
-| [DanielXMoore/Civet](https://github.com/DanielXMoore/Civet) · ★ 1,989 | [#2311](https://github.com/DanielXMoore/Civet/pull/2311), [#2296](https://github.com/DanielXMoore/Civet/pull/2296) |
-| [yjid/kensaku](https://github.com/yjid/kensaku) · ★ 1,971 | [#150](https://github.com/yjid/kensaku/pull/150) |
-| [Macro-Deck-App/Macro-Deck](https://github.com/Macro-Deck-App/Macro-Deck) · ★ 1,962 | [#1762](https://github.com/Macro-Deck-App/Macro-Deck/pull/1762), [#1765](https://github.com/Macro-Deck-App/Macro-Deck/pull/1765), [#1715](https://github.com/Macro-Deck-App/Macro-Deck/pull/1715) |
-| [kubb-labs/kubb](https://github.com/kubb-labs/kubb) · ★ 1,864 | [#4401](https://github.com/kubb-labs/kubb/pull/4401) |
+| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) · ★ 2,705 | [#4482](https://github.com/CrossGL/crosstl/pull/4482), [#4476](https://github.com/CrossGL/crosstl/pull/4476), [#4477](https://github.com/CrossGL/crosstl/pull/4477) |
+| [ueberdosis/hocuspocus](https://github.com/ueberdosis/hocuspocus) · ★ 2,680 | [#1213](https://github.com/ueberdosis/hocuspocus/pull/1213) |
+| [algesten/ureq](https://github.com/algesten/ureq) · ★ 2,239 | [#1223](https://github.com/algesten/ureq/pull/1223) |
+| [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) · ★ 2,174 | [#2047](https://github.com/doobidoo/mcp-memory-service/pull/2047) |
+| [mezonai/mezon](https://github.com/mezonai/mezon) · ★ 2,034 | [#14217](https://github.com/mezonai/mezon/pull/14217) |
+| [DanielXMoore/Civet](https://github.com/DanielXMoore/Civet) · ★ 1,991 | [#2311](https://github.com/DanielXMoore/Civet/pull/2311), [#2296](https://github.com/DanielXMoore/Civet/pull/2296) |
+| [yjid/kensaku](https://github.com/yjid/kensaku) · ★ 1,977 | [#150](https://github.com/yjid/kensaku/pull/150) |
+| [Macro-Deck-App/Macro-Deck](https://github.com/Macro-Deck-App/Macro-Deck) · ★ 1,965 | [#1762](https://github.com/Macro-Deck-App/Macro-Deck/pull/1762), [#1765](https://github.com/Macro-Deck-App/Macro-Deck/pull/1765), [#1715](https://github.com/Macro-Deck-App/Macro-Deck/pull/1715) |
+| [kubb-labs/kubb](https://github.com/kubb-labs/kubb) · ★ 1,866 | [#4401](https://github.com/kubb-labs/kubb/pull/4401) |
 | [marin-m/vmlinux-to-elf](https://github.com/marin-m/vmlinux-to-elf) · ★ 1,857 | [#105](https://github.com/marin-m/vmlinux-to-elf/pull/105) |
-| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) · ★ 1,708 | [#5895](https://github.com/vshulcz/deja-vu/pull/5895) |
+| [superfly/flyctl](https://github.com/superfly/flyctl) · ★ 1,727 | [#5623](https://github.com/superfly/flyctl/pull/5623) |
+| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) · ★ 1,712 | [#5895](https://github.com/vshulcz/deja-vu/pull/5895) |
 | [kovetskiy/mark](https://github.com/kovetskiy/mark) · ★ 1,623 | [#1122](https://github.com/kovetskiy/mark/pull/1122) |
+| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) · ★ 1,612 | [#381](https://github.com/erkamyaman/unslop-anything/pull/381), [#364](https://github.com/erkamyaman/unslop-anything/pull/364), [#350](https://github.com/erkamyaman/unslop-anything/pull/350), [#330](https://github.com/erkamyaman/unslop-anything/pull/330), [#309](https://github.com/erkamyaman/unslop-anything/pull/309), [#310](https://github.com/erkamyaman/unslop-anything/pull/310) |
 | [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock) · ★ 1,537 | [#1368](https://github.com/liquidmetal-dev/flintlock/pull/1368), [#1356](https://github.com/liquidmetal-dev/flintlock/pull/1356) |
 | [growilabs/growi](https://github.com/growilabs/growi) · ★ 1,480 | [#12123](https://github.com/growilabs/growi/pull/12123), [#12104](https://github.com/growilabs/growi/pull/12104) |
 | [PyTables/PyTables](https://github.com/PyTables/PyTables) · ★ 1,378 | [#1392](https://github.com/PyTables/PyTables/pull/1392) |
 | [cursorless-dev/cursorless](https://github.com/cursorless-dev/cursorless) · ★ 1,346 | [#3385](https://github.com/cursorless-dev/cursorless/pull/3385) |
-| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) · ★ 1,288 | [#381](https://github.com/erkamyaman/unslop-anything/pull/381), [#364](https://github.com/erkamyaman/unslop-anything/pull/364), [#350](https://github.com/erkamyaman/unslop-anything/pull/350), [#330](https://github.com/erkamyaman/unslop-anything/pull/330), [#309](https://github.com/erkamyaman/unslop-anything/pull/309), [#310](https://github.com/erkamyaman/unslop-anything/pull/310) |
-| [eugenioenko/ttt](https://github.com/eugenioenko/ttt) · ★ 1,192 | [#1834](https://github.com/eugenioenko/ttt/pull/1834), [#1472](https://github.com/eugenioenko/ttt/pull/1472), [#1026](https://github.com/eugenioenko/ttt/pull/1026) |
+| [eugenioenko/ttt](https://github.com/eugenioenko/ttt) · ★ 1,198 | [#1834](https://github.com/eugenioenko/ttt/pull/1834), [#1472](https://github.com/eugenioenko/ttt/pull/1472), [#1026](https://github.com/eugenioenko/ttt/pull/1026) |
 | [kookxiang/jellyfin-plugin-bangumi](https://github.com/kookxiang/jellyfin-plugin-bangumi) · ★ 1,153 | [#298](https://github.com/kookxiang/jellyfin-plugin-bangumi/pull/298) |
-| [desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm) · ★ 1,145 | [#3021](https://github.com/desplega-ai/agent-swarm/pull/3021), [#2807](https://github.com/desplega-ai/agent-swarm/pull/2807) |
-| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) · ★ 1,006 | [#11570](https://github.com/ChurchCRM/CRM/pull/11570) |
-| [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) · ★ 983 | [#648](https://github.com/Cygnux-Labs/Tracekit/pull/648) |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) · ★ 930 | [#69](https://github.com/erkamyaman/safe-anything/pull/69) |
+| [desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm) · ★ 1,147 | [#3021](https://github.com/desplega-ai/agent-swarm/pull/3021), [#2807](https://github.com/desplega-ai/agent-swarm/pull/2807) |
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) · ★ 1,005 | [#11570](https://github.com/ChurchCRM/CRM/pull/11570) |
+| [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) · ★ 981 | [#648](https://github.com/Cygnux-Labs/Tracekit/pull/648) |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) · ★ 940 | [#69](https://github.com/erkamyaman/safe-anything/pull/69) |
 | [python-social-auth/social-core](https://github.com/python-social-auth/social-core) · ★ 928 | [#2163](https://github.com/python-social-auth/social-core/pull/2163) |
-| [microsoft/nvx](https://github.com/microsoft/nvx) · ★ 881 | [#735](https://github.com/microsoft/nvx/pull/735), [#579](https://github.com/microsoft/nvx/pull/579), [#584](https://github.com/microsoft/nvx/pull/584), [#585](https://github.com/microsoft/nvx/pull/585), [#578](https://github.com/microsoft/nvx/pull/578), [#577](https://github.com/microsoft/nvx/pull/577), [#576](https://github.com/microsoft/nvx/pull/576), [#580](https://github.com/microsoft/nvx/pull/580), [#582](https://github.com/microsoft/nvx/pull/582), [#523](https://github.com/microsoft/nvx/pull/523), [#534](https://github.com/microsoft/nvx/pull/534), [#530](https://github.com/microsoft/nvx/pull/530) |
-| [shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) · ★ 812 | [#535](https://github.com/shuxiachai/academic-commercialization-agent/pull/535), [#482](https://github.com/shuxiachai/academic-commercialization-agent/pull/482), [#437](https://github.com/shuxiachai/academic-commercialization-agent/pull/437) |
-| [lachydotmcg/capri-desktop](https://github.com/lachydotmcg/capri-desktop) · ★ 797 | [#192](https://github.com/lachydotmcg/capri-desktop/pull/192) |
+| [microsoft/nvx](https://github.com/microsoft/nvx) · ★ 882 | [#735](https://github.com/microsoft/nvx/pull/735), [#579](https://github.com/microsoft/nvx/pull/579), [#584](https://github.com/microsoft/nvx/pull/584), [#585](https://github.com/microsoft/nvx/pull/585), [#578](https://github.com/microsoft/nvx/pull/578), [#577](https://github.com/microsoft/nvx/pull/577), [#576](https://github.com/microsoft/nvx/pull/576), [#580](https://github.com/microsoft/nvx/pull/580), [#582](https://github.com/microsoft/nvx/pull/582), [#523](https://github.com/microsoft/nvx/pull/523), [#534](https://github.com/microsoft/nvx/pull/534), [#530](https://github.com/microsoft/nvx/pull/530) |
+| [shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) · ★ 814 | [#535](https://github.com/shuxiachai/academic-commercialization-agent/pull/535), [#482](https://github.com/shuxiachai/academic-commercialization-agent/pull/482), [#437](https://github.com/shuxiachai/academic-commercialization-agent/pull/437) |
+| [lachydotmcg/capri-desktop](https://github.com/lachydotmcg/capri-desktop) · ★ 800 | [#192](https://github.com/lachydotmcg/capri-desktop/pull/192) |
 | [openOMSI-org/openOMSI](https://github.com/openOMSI-org/openOMSI) · ★ 793 | [#3442](https://github.com/openOMSI-org/openOMSI/pull/3442) |
-| [voidzero-dev/void](https://github.com/voidzero-dev/void) · ★ 739 | [#593](https://github.com/voidzero-dev/void/pull/593) |
-| [typst/hayagriva](https://github.com/typst/hayagriva) · ★ 726 | [#562](https://github.com/typst/hayagriva/pull/562) |
+| [voidzero-dev/void](https://github.com/voidzero-dev/void) · ★ 741 | [#593](https://github.com/voidzero-dev/void/pull/593) |
+| [typst/hayagriva](https://github.com/typst/hayagriva) · ★ 727 | [#562](https://github.com/typst/hayagriva/pull/562) |
 | [BabylonJS/Exporters](https://github.com/BabylonJS/Exporters) · ★ 707 | [#1162](https://github.com/BabylonJS/Exporters/pull/1162) |
-| [solongate/agent-security](https://github.com/solongate/agent-security) · ★ 691 | [#400](https://github.com/solongate/agent-security/pull/400) |
+| [solongate/agent-security](https://github.com/solongate/agent-security) · ★ 690 | [#400](https://github.com/solongate/agent-security/pull/400) |
 | [Ahoo-Wang/CosId](https://github.com/Ahoo-Wang/CosId) · ★ 653 | [#1464](https://github.com/Ahoo-Wang/CosId/pull/1464) |
-| [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) · ★ 650 | [#803](https://github.com/mogenius/renovate-operator/pull/803) |
+| [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) · ★ 651 | [#803](https://github.com/mogenius/renovate-operator/pull/803) |
 | [spellshift/realm](https://github.com/spellshift/realm) · ★ 650 | [#2499](https://github.com/spellshift/realm/pull/2499) |
 | [matrixorigin/memoria](https://github.com/matrixorigin/memoria) · ★ 631 | [#394](https://github.com/matrixorigin/memoria/pull/394) |
-| [agentpit-io/hunter-community](https://github.com/agentpit-io/hunter-community) · ★ 624 | [#57](https://github.com/agentpit-io/hunter-community/pull/57) |
+| [agentpit-io/hunter-community](https://github.com/agentpit-io/hunter-community) · ★ 625 | [#57](https://github.com/agentpit-io/hunter-community/pull/57) |
+| [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) · ★ 616 | [#210](https://github.com/erkamyaman/rea-games/pull/210), [#189](https://github.com/erkamyaman/rea-games/pull/189), [#116](https://github.com/erkamyaman/rea-games/pull/116) |
 | [gitbutlerapp/grit](https://github.com/gitbutlerapp/grit) · ★ 600 | [#1233](https://github.com/gitbutlerapp/grit/pull/1233) |
-| [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) · ★ 596 | [#210](https://github.com/erkamyaman/rea-games/pull/210), [#189](https://github.com/erkamyaman/rea-games/pull/189), [#116](https://github.com/erkamyaman/rea-games/pull/116) |
-| [bgrabitmap/lazpaint](https://github.com/bgrabitmap/lazpaint) · ★ 558 | [#651](https://github.com/bgrabitmap/lazpaint/pull/651) |
+| [bgrabitmap/lazpaint](https://github.com/bgrabitmap/lazpaint) · ★ 559 | [#651](https://github.com/bgrabitmap/lazpaint/pull/651) |
 | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) · ★ 524 | [#8597](https://github.com/fork-commit-merge/fork-commit-merge/pull/8597), [#8595](https://github.com/fork-commit-merge/fork-commit-merge/pull/8595), [#8594](https://github.com/fork-commit-merge/fork-commit-merge/pull/8594), [#8593](https://github.com/fork-commit-merge/fork-commit-merge/pull/8593), [#8592](https://github.com/fork-commit-merge/fork-commit-merge/pull/8592), [#8578](https://github.com/fork-commit-merge/fork-commit-merge/pull/8578), [#8437](https://github.com/fork-commit-merge/fork-commit-merge/pull/8437), [#8422](https://github.com/fork-commit-merge/fork-commit-merge/pull/8422), [#8420](https://github.com/fork-commit-merge/fork-commit-merge/pull/8420), [#8419](https://github.com/fork-commit-merge/fork-commit-merge/pull/8419), [#8421](https://github.com/fork-commit-merge/fork-commit-merge/pull/8421) |
-| [GoDiao/dreamcoder](https://github.com/GoDiao/dreamcoder) · ★ 513 | [#298](https://github.com/GoDiao/dreamcoder/pull/298) |
+| [GoDiao/dreamcoder](https://github.com/GoDiao/dreamcoder) · ★ 514 | [#298](https://github.com/GoDiao/dreamcoder/pull/298) |
 | [open-telemetry/opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation) · ★ 513 | [#1790](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1790) |
 | [auto-differentiation/xad](https://github.com/auto-differentiation/xad) · ★ 446 | [#284](https://github.com/auto-differentiation/xad/pull/284) |
 | [netxms/netxms](https://github.com/netxms/netxms) · ★ 434 | [#3887](https://github.com/netxms/netxms/pull/3887) |
 | [open-policy-agent/regal](https://github.com/open-policy-agent/regal) · ★ 417 | [#2144](https://github.com/open-policy-agent/regal/pull/2144) |
 | [honeycombio/refinery](https://github.com/honeycombio/refinery) · ★ 411 | [#1912](https://github.com/honeycombio/refinery/pull/1912) |
 | [Workday/canvas-kit](https://github.com/Workday/canvas-kit) · ★ 370 | [#4231](https://github.com/Workday/canvas-kit/pull/4231) |
-| [lacs-project/sysknife](https://github.com/lacs-project/sysknife) · ★ 350 | [#806](https://github.com/lacs-project/sysknife/pull/806) |
-| [nim-works/nimskull](https://github.com/nim-works/nimskull) · ★ 350 | [#1747](https://github.com/nim-works/nimskull/pull/1747) |
+| [lacs-project/sysknife](https://github.com/lacs-project/sysknife) · ★ 354 | [#806](https://github.com/lacs-project/sysknife/pull/806) |
+| [nim-works/nimskull](https://github.com/nim-works/nimskull) · ★ 351 | [#1747](https://github.com/nim-works/nimskull/pull/1747) |
 | [cortex-command-community/Cortex-Command-Community-Project](https://github.com/cortex-command-community/Cortex-Command-Community-Project) · ★ 348 | [#322](https://github.com/cortex-command-community/Cortex-Command-Community-Project/pull/322) |
 | [aminueza/terraform-provider-minio](https://github.com/aminueza/terraform-provider-minio) · ★ 346 | [#1400](https://github.com/aminueza/terraform-provider-minio/pull/1400) |
-| [zuiho-kai/bothouse](https://github.com/zuiho-kai/bothouse) · ★ 335 | [#1029](https://github.com/zuiho-kai/bothouse/pull/1029) |
-| [sven-n/MuMain](https://github.com/sven-n/MuMain) · ★ 334 | [#1132](https://github.com/sven-n/MuMain/pull/1132) |
+| [zuiho-kai/bothouse](https://github.com/zuiho-kai/bothouse) · ★ 340 | [#1029](https://github.com/zuiho-kai/bothouse/pull/1029) |
+| [sven-n/MuMain](https://github.com/sven-n/MuMain) · ★ 335 | [#1132](https://github.com/sven-n/MuMain/pull/1132) |
 | [abaplint/abaplint](https://github.com/abaplint/abaplint) · ★ 326 | [#4782](https://github.com/abaplint/abaplint/pull/4782) |
 | [coco-research/coco](https://github.com/coco-research/coco) · ★ 323 | [#608](https://github.com/coco-research/coco/pull/608) |
-| [opencloud-eu/web](https://github.com/opencloud-eu/web) · ★ 305 | [#3645](https://github.com/opencloud-eu/web/pull/3645) |
+| [opencloud-eu/web](https://github.com/opencloud-eu/web) · ★ 306 | [#3645](https://github.com/opencloud-eu/web/pull/3645) |
 | [open-constructs/cdk-terrain](https://github.com/open-constructs/cdk-terrain) · ★ 285 | [#541](https://github.com/open-constructs/cdk-terrain/pull/541) |
 | [sarchlab/mgpusim](https://github.com/sarchlab/mgpusim) · ★ 278 | [#384](https://github.com/sarchlab/mgpusim/pull/384) |
 | [yeonjuan/html-eslint](https://github.com/yeonjuan/html-eslint) · ★ 276 | [#733](https://github.com/yeonjuan/html-eslint/pull/733) |
@@ -122,16 +123,17 @@
 | [AlertaDengue/PySUS](https://github.com/AlertaDengue/PySUS) · ★ 257 | [#374](https://github.com/AlertaDengue/PySUS/pull/374) |
 | [fetrarij/ngx-daterangepicker-material](https://github.com/fetrarij/ngx-daterangepicker-material) · ★ 253 | [#642](https://github.com/fetrarij/ngx-daterangepicker-material/pull/642), [#602](https://github.com/fetrarij/ngx-daterangepicker-material/pull/602) |
 | [mlemgroup/mlem](https://github.com/mlemgroup/mlem) · ★ 252 | [#3127](https://github.com/mlemgroup/mlem/pull/3127) |
+| [openlibhums/janeway](https://github.com/openlibhums/janeway) · ★ 246 | [#5682](https://github.com/openlibhums/janeway/pull/5682) |
 | [pulumi/pulumi-awsx](https://github.com/pulumi/pulumi-awsx) · ★ 246 | [#2267](https://github.com/pulumi/pulumi-awsx/pull/2267) |
-| [openlibhums/janeway](https://github.com/openlibhums/janeway) · ★ 245 | [#5682](https://github.com/openlibhums/janeway/pull/5682) |
-| [obielin/skillshield](https://github.com/obielin/skillshield) · ★ 232 | [#154](https://github.com/obielin/skillshield/pull/154), [#155](https://github.com/obielin/skillshield/pull/155), [#149](https://github.com/obielin/skillshield/pull/149), [#132](https://github.com/obielin/skillshield/pull/132) |
+| [obielin/skillshield](https://github.com/obielin/skillshield) · ★ 235 | [#154](https://github.com/obielin/skillshield/pull/154), [#155](https://github.com/obielin/skillshield/pull/155), [#149](https://github.com/obielin/skillshield/pull/149), [#132](https://github.com/obielin/skillshield/pull/132) |
 | [guardana/guardana](https://github.com/guardana/guardana) · ★ 232 | [#369](https://github.com/guardana/guardana/pull/369) |
+| [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) · ★ 226 | [#1016](https://github.com/open-nvr/open-nvr/pull/1016) |
 | [tektoncd/pipelines-as-code](https://github.com/tektoncd/pipelines-as-code) · ★ 223 | [#3089](https://github.com/tektoncd/pipelines-as-code/pull/3089) |
 | [randovania/randovania](https://github.com/randovania/randovania) · ★ 222 | [#9651](https://github.com/randovania/randovania/pull/9651) |
-| [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener) · ★ 217 | [#5980](https://github.com/prime-radiant-inc/evener/pull/5980) |
-| [mochi-fish/dsh-fish](https://github.com/mochi-fish/dsh-fish) · ★ 215 | [#2](https://github.com/mochi-fish/dsh-fish/pull/2) |
+| [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener) · ★ 218 | [#5980](https://github.com/prime-radiant-inc/evener/pull/5980) |
+| [mochi-fish/dsh-fish](https://github.com/mochi-fish/dsh-fish) · ★ 217 | [#2](https://github.com/mochi-fish/dsh-fish/pull/2) |
+| [alexdlaird/amazon-orders](https://github.com/alexdlaird/amazon-orders) · ★ 213 | [#167](https://github.com/alexdlaird/amazon-orders/pull/167) |
 | [agntcy/dir](https://github.com/agntcy/dir) · ★ 211 | [#2536](https://github.com/agntcy/dir/pull/2536), [#2502](https://github.com/agntcy/dir/pull/2502), [#2489](https://github.com/agntcy/dir/pull/2489), [#2463](https://github.com/agntcy/dir/pull/2463) |
-| [alexdlaird/amazon-orders](https://github.com/alexdlaird/amazon-orders) · ★ 211 | [#167](https://github.com/alexdlaird/amazon-orders/pull/167) |
 | [apache/shenyu-dashboard](https://github.com/apache/shenyu-dashboard) · ★ 210 | [#793](https://github.com/apache/shenyu-dashboard/pull/793) |
 | [conveyordata/data-product-portal](https://github.com/conveyordata/data-product-portal) · ★ 206 | [#4995](https://github.com/conveyordata/data-product-portal/pull/4995) |
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) · ★ 205 | [#675](https://github.com/prapaa-ai/agav/pull/675) |
@@ -144,14 +146,14 @@
 | [fly-apps/dockerfile-node](https://github.com/fly-apps/dockerfile-node) · ★ 187 | [#169](https://github.com/fly-apps/dockerfile-node/pull/169) |
 | [szymdzum/browser-debugger-cli](https://github.com/szymdzum/browser-debugger-cli) · ★ 187 | [#651](https://github.com/szymdzum/browser-debugger-cli/pull/651) |
 | [GoogleChromeLabs/css-web-ui-demos](https://github.com/GoogleChromeLabs/css-web-ui-demos) · ★ 185 | [#106](https://github.com/GoogleChromeLabs/css-web-ui-demos/pull/106) |
-| [AsoBeast/asobeast](https://github.com/AsoBeast/asobeast) · ★ 181 | [#751](https://github.com/AsoBeast/asobeast/pull/751) |
+| [AsoBeast/asobeast](https://github.com/AsoBeast/asobeast) · ★ 183 | [#751](https://github.com/AsoBeast/asobeast/pull/751) |
 | [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) · ★ 176 | [#719](https://github.com/peterstace/simplefeatures/pull/719) |
 | [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) · ★ 168 | [#249](https://github.com/snowops-oss/snowopslabs/pull/249), [#207](https://github.com/snowops-oss/snowopslabs/pull/207), [#206](https://github.com/snowops-oss/snowopslabs/pull/206) |
+| [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) · ★ 162 | [#140](https://github.com/pablocaeg/sloptotal/pull/140), [#134](https://github.com/pablocaeg/sloptotal/pull/134) |
 | [antropos17/Aegis](https://github.com/antropos17/Aegis) · ★ 162 | [#1250](https://github.com/antropos17/Aegis/pull/1250) |
 | [ml-research/liground](https://github.com/ml-research/liground) · ★ 161 | [#322](https://github.com/ml-research/liground/pull/322) |
-| [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) · ★ 160 | [#140](https://github.com/pablocaeg/sloptotal/pull/140), [#134](https://github.com/pablocaeg/sloptotal/pull/134) |
+| [Drackrath/Aurelia](https://github.com/Drackrath/Aurelia) · ★ 155 | [#69](https://github.com/Drackrath/Aurelia/pull/69) |
 | [ldbumble/taskuary](https://github.com/ldbumble/taskuary) · ★ 155 | [#185](https://github.com/ldbumble/taskuary/pull/185) |
-| [Drackrath/Aurelia](https://github.com/Drackrath/Aurelia) · ★ 154 | [#69](https://github.com/Drackrath/Aurelia/pull/69) |
 | [lvcabral/brs-engine](https://github.com/lvcabral/brs-engine) · ★ 149 | [#1267](https://github.com/lvcabral/brs-engine/pull/1267) |
 | [SAIC-iSmart-API/saic-python-mqtt-gateway](https://github.com/SAIC-iSmart-API/saic-python-mqtt-gateway) · ★ 146 | [#537](https://github.com/SAIC-iSmart-API/saic-python-mqtt-gateway/pull/537) |
 | [X-Sharp/XSharpPublic](https://github.com/X-Sharp/XSharpPublic) · ★ 146 | [#2169](https://github.com/X-Sharp/XSharpPublic/pull/2169) |
@@ -162,76 +164,77 @@
 | [lnccbrown/HSSM](https://github.com/lnccbrown/HSSM) · ★ 131 | [#1546](https://github.com/lnccbrown/HSSM/pull/1546) |
 | [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX) · ★ 127 | [#591](https://github.com/ajitpratap0/GoSQLX/pull/591) |
 | [PINNeAPPle-Labs/PINNeAPPle](https://github.com/PINNeAPPle-Labs/PINNeAPPle) · ★ 124 | [#1662](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/1662), [#453](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/453) |
+| [NVIDIA/k8s-test-infra](https://github.com/NVIDIA/k8s-test-infra) · ★ 124 | [#1155](https://github.com/NVIDIA/k8s-test-infra/pull/1155) |
+| [zsviczian/kplex](https://github.com/zsviczian/kplex) · ★ 124 | [#259](https://github.com/zsviczian/kplex/pull/259) |
 | [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) · ★ 123 | [#47](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/47), [#46](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/46), [#32](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/32), [#11](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/11), [#10](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/10), [#9](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/9) |
-| [NVIDIA/k8s-test-infra](https://github.com/NVIDIA/k8s-test-infra) · ★ 123 | [#1155](https://github.com/NVIDIA/k8s-test-infra/pull/1155) |
-| [zsviczian/kplex](https://github.com/zsviczian/kplex) · ★ 123 | [#259](https://github.com/zsviczian/kplex/pull/259) |
 | [arthurpanhku/dvalincode](https://github.com/arthurpanhku/dvalincode) · ★ 121 | [#331](https://github.com/arthurpanhku/dvalincode/pull/331) |
+| [opensro-dev/opensro](https://github.com/opensro-dev/opensro) · ★ 121 | [#4097](https://github.com/opensro-dev/opensro/pull/4097) |
 | [amiantos/lurker](https://github.com/amiantos/lurker) · ★ 119 | [#1483](https://github.com/amiantos/lurker/pull/1483) |
 | [DouglasNeuroInformatics/OpenDataCapture](https://github.com/DouglasNeuroInformatics/OpenDataCapture) · ★ 119 | [#1809](https://github.com/DouglasNeuroInformatics/OpenDataCapture/pull/1809) |
-| [opensro-dev/opensro](https://github.com/opensro-dev/opensro) · ★ 119 | [#4097](https://github.com/opensro-dev/opensro/pull/4097) |
 | [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens) · ★ 115 | [#441](https://github.com/FROWNINGdev/orm-lens/pull/441), [#235](https://github.com/FROWNINGdev/orm-lens/pull/235) |
 | [msbelaid/PlugBrain](https://github.com/msbelaid/PlugBrain) · ★ 114 | [#309](https://github.com/msbelaid/PlugBrain/pull/309), [#308](https://github.com/msbelaid/PlugBrain/pull/308), [#306](https://github.com/msbelaid/PlugBrain/pull/306), [#298](https://github.com/msbelaid/PlugBrain/pull/298), [#287](https://github.com/msbelaid/PlugBrain/pull/287) |
 | [nubo-db/dynoxide](https://github.com/nubo-db/dynoxide) · ★ 112 | [#269](https://github.com/nubo-db/dynoxide/pull/269) |
 | [zooniverse/front-end-monorepo](https://github.com/zooniverse/front-end-monorepo) · ★ 112 | [#7639](https://github.com/zooniverse/front-end-monorepo/pull/7639) |
 | [appandflow/stim](https://github.com/appandflow/stim) · ★ 103 | [#4435](https://github.com/appandflow/stim/pull/4435), [#4432](https://github.com/appandflow/stim/pull/4432) |
 | [gardener/external-dns-management](https://github.com/gardener/external-dns-management) · ★ 96 | [#1151](https://github.com/gardener/external-dns-management/pull/1151) |
-| [userFRM/egui-charts](https://github.com/userFRM/egui-charts) · ★ 91 | [#4396](https://github.com/userFRM/egui-charts/pull/4396), [#2559](https://github.com/userFRM/egui-charts/pull/2559), [#2495](https://github.com/userFRM/egui-charts/pull/2495), [#2362](https://github.com/userFRM/egui-charts/pull/2362) |
+| [userFRM/egui-charts](https://github.com/userFRM/egui-charts) · ★ 92 | [#4396](https://github.com/userFRM/egui-charts/pull/4396), [#2559](https://github.com/userFRM/egui-charts/pull/2559), [#2495](https://github.com/userFRM/egui-charts/pull/2495), [#2362](https://github.com/userFRM/egui-charts/pull/2362) |
 | [HarperFast/harper](https://github.com/HarperFast/harper) · ★ 91 | [#3185](https://github.com/HarperFast/harper/pull/3185) |
 | [davidfstr/Crystal-Web-Archiver](https://github.com/davidfstr/Crystal-Web-Archiver) · ★ 89 | [#317](https://github.com/davidfstr/Crystal-Web-Archiver/pull/317) |
 | [bitfighter/bitfighter](https://github.com/bitfighter/bitfighter) · ★ 88 | [#845](https://github.com/bitfighter/bitfighter/pull/845) |
 | [afreidah/s3-orchestrator](https://github.com/afreidah/s3-orchestrator) · ★ 86 | [#1939](https://github.com/afreidah/s3-orchestrator/pull/1939) |
 | [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) · ★ 86 | [#102](https://github.com/SikamikanikoBG/patzer/pull/102) |
 | [Avenx-JS/avenx-js](https://github.com/Avenx-JS/avenx-js) · ★ 82 | [#2149](https://github.com/Avenx-JS/avenx-js/pull/2149), [#2147](https://github.com/Avenx-JS/avenx-js/pull/2147), [#2145](https://github.com/Avenx-JS/avenx-js/pull/2145), [#2116](https://github.com/Avenx-JS/avenx-js/pull/2116), [#2112](https://github.com/Avenx-JS/avenx-js/pull/2112), [#2111](https://github.com/Avenx-JS/avenx-js/pull/2111), [#2110](https://github.com/Avenx-JS/avenx-js/pull/2110), [#2109](https://github.com/Avenx-JS/avenx-js/pull/2109), [#2029](https://github.com/Avenx-JS/avenx-js/pull/2029), [#1924](https://github.com/Avenx-JS/avenx-js/pull/1924), [#1842](https://github.com/Avenx-JS/avenx-js/pull/1842), [#1841](https://github.com/Avenx-JS/avenx-js/pull/1841), [#1840](https://github.com/Avenx-JS/avenx-js/pull/1840), [#1808](https://github.com/Avenx-JS/avenx-js/pull/1808), [#1792](https://github.com/Avenx-JS/avenx-js/pull/1792), [#1791](https://github.com/Avenx-JS/avenx-js/pull/1791), [#1785](https://github.com/Avenx-JS/avenx-js/pull/1785), [#1784](https://github.com/Avenx-JS/avenx-js/pull/1784), [#1782](https://github.com/Avenx-JS/avenx-js/pull/1782), [#1781](https://github.com/Avenx-JS/avenx-js/pull/1781), [#1742](https://github.com/Avenx-JS/avenx-js/pull/1742), [#1741](https://github.com/Avenx-JS/avenx-js/pull/1741), [#1740](https://github.com/Avenx-JS/avenx-js/pull/1740), [#1718](https://github.com/Avenx-JS/avenx-js/pull/1718), [#1697](https://github.com/Avenx-JS/avenx-js/pull/1697), [#1685](https://github.com/Avenx-JS/avenx-js/pull/1685), [#1675](https://github.com/Avenx-JS/avenx-js/pull/1675), [#1674](https://github.com/Avenx-JS/avenx-js/pull/1674), [#1669](https://github.com/Avenx-JS/avenx-js/pull/1669), [#1668](https://github.com/Avenx-JS/avenx-js/pull/1668), [#1661](https://github.com/Avenx-JS/avenx-js/pull/1661), [#1614](https://github.com/Avenx-JS/avenx-js/pull/1614), [#1612](https://github.com/Avenx-JS/avenx-js/pull/1612), [#1592](https://github.com/Avenx-JS/avenx-js/pull/1592), [#1576](https://github.com/Avenx-JS/avenx-js/pull/1576), [#1572](https://github.com/Avenx-JS/avenx-js/pull/1572), [#1556](https://github.com/Avenx-JS/avenx-js/pull/1556), [#1551](https://github.com/Avenx-JS/avenx-js/pull/1551), [#1509](https://github.com/Avenx-JS/avenx-js/pull/1509), [#1508](https://github.com/Avenx-JS/avenx-js/pull/1508), [#1500](https://github.com/Avenx-JS/avenx-js/pull/1500), [#1485](https://github.com/Avenx-JS/avenx-js/pull/1485) |
-| [TaewoooPark/Motifcode](https://github.com/TaewoooPark/Motifcode) · ★ 80 | [#85](https://github.com/TaewoooPark/Motifcode/pull/85) |
+| [TaewoooPark/Motifcode](https://github.com/TaewoooPark/Motifcode) · ★ 81 | [#85](https://github.com/TaewoooPark/Motifcode/pull/85) |
 | [Waffleslop/POTACAT](https://github.com/Waffleslop/POTACAT) · ★ 80 | [#222](https://github.com/Waffleslop/POTACAT/pull/222) |
+| [hystax/optscale-kompressor](https://github.com/hystax/optscale-kompressor) · ★ 78 | [#40](https://github.com/hystax/optscale-kompressor/pull/40) |
+| [TMHSDigital/Free-Game-Dev-Assets](https://github.com/TMHSDigital/Free-Game-Dev-Assets) · ★ 78 | [#122](https://github.com/TMHSDigital/Free-Game-Dev-Assets/pull/122) |
 | [meellm/MeManga](https://github.com/meellm/MeManga) · ★ 77 | [#430](https://github.com/meellm/MeManga/pull/430), [#431](https://github.com/meellm/MeManga/pull/431) |
 | [hyperledger-labs/fabric-smart-client](https://github.com/hyperledger-labs/fabric-smart-client) · ★ 77 | [#2200](https://github.com/hyperledger-labs/fabric-smart-client/pull/2200) |
-| [hystax/optscale-kompressor](https://github.com/hystax/optscale-kompressor) · ★ 77 | [#40](https://github.com/hystax/optscale-kompressor/pull/40) |
-| [TMHSDigital/Free-Game-Dev-Assets](https://github.com/TMHSDigital/Free-Game-Dev-Assets) · ★ 77 | [#122](https://github.com/TMHSDigital/Free-Game-Dev-Assets/pull/122) |
 | [oceanprotocol/ocean-node](https://github.com/oceanprotocol/ocean-node) · ★ 76 | [#1585](https://github.com/oceanprotocol/ocean-node/pull/1585) |
-| [transit-audio/transit](https://github.com/transit-audio/transit) · ★ 71 | [#754](https://github.com/transit-audio/transit/pull/754), [#750](https://github.com/transit-audio/transit/pull/750), [#434](https://github.com/transit-audio/transit/pull/434), [#337](https://github.com/transit-audio/transit/pull/337), [#46](https://github.com/transit-audio/transit/pull/46) |
+| [transit-audio/transit](https://github.com/transit-audio/transit) · ★ 72 | [#754](https://github.com/transit-audio/transit/pull/754), [#750](https://github.com/transit-audio/transit/pull/750), [#434](https://github.com/transit-audio/transit/pull/434), [#337](https://github.com/transit-audio/transit/pull/337), [#46](https://github.com/transit-audio/transit/pull/46) |
+| [BeppeTemp/cartographer](https://github.com/BeppeTemp/cartographer) · ★ 72 | [#2482](https://github.com/BeppeTemp/cartographer/pull/2482), [#934](https://github.com/BeppeTemp/cartographer/pull/934) |
 | [storyblok/monoblok](https://github.com/storyblok/monoblok) · ★ 70 | [#920](https://github.com/storyblok/monoblok/pull/920), [#919](https://github.com/storyblok/monoblok/pull/919) |
-| [BeppeTemp/cartographer](https://github.com/BeppeTemp/cartographer) · ★ 70 | [#934](https://github.com/BeppeTemp/cartographer/pull/934) |
 | [OpenLakeForge/openlakeforge](https://github.com/OpenLakeForge/openlakeforge) · ★ 70 | [#1047](https://github.com/OpenLakeForge/openlakeforge/pull/1047) |
 | [sageox/ox](https://github.com/sageox/ox) · ★ 68 | [#1917](https://github.com/sageox/ox/pull/1917) |
 | [grommet/hpe-design-system](https://github.com/grommet/hpe-design-system) · ★ 67 | [#6821](https://github.com/grommet/hpe-design-system/pull/6821) |
 | [awxkee/moxcms](https://github.com/awxkee/moxcms) · ★ 62 | [#206](https://github.com/awxkee/moxcms/pull/206) |
 | [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) · ★ 61 | [#35](https://github.com/rakeshnitb23/toolism/pull/35), [#56](https://github.com/rakeshnitb23/toolism/pull/56) |
+| [yakew7/DesignHub](https://github.com/yakew7/DesignHub) · ★ 60 | [#231](https://github.com/yakew7/DesignHub/pull/231) |
 | [SKaiNET-developers/SKaiNET](https://github.com/SKaiNET-developers/SKaiNET) · ★ 59 | [#1552](https://github.com/SKaiNET-developers/SKaiNET/pull/1552) |
-| [yakew7/DesignHub](https://github.com/yakew7/DesignHub) · ★ 59 | [#231](https://github.com/yakew7/DesignHub/pull/231) |
 | [peterdsp/Magnetio](https://github.com/peterdsp/Magnetio) · ★ 57 | [#183](https://github.com/peterdsp/Magnetio/pull/183) |
 | [TheVicky1/Pact_OS](https://github.com/TheVicky1/Pact_OS) · ★ 56 | [#816](https://github.com/TheVicky1/Pact_OS/pull/816), [#785](https://github.com/TheVicky1/Pact_OS/pull/785), [#814](https://github.com/TheVicky1/Pact_OS/pull/814), [#781](https://github.com/TheVicky1/Pact_OS/pull/781) |
-| [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) · ★ 53 | [#466](https://github.com/srpadmanabhuni/agentest/pull/466), [#348](https://github.com/srpadmanabhuni/agentest/pull/348), [#341](https://github.com/srpadmanabhuni/agentest/pull/341), [#330](https://github.com/srpadmanabhuni/agentest/pull/330), [#257](https://github.com/srpadmanabhuni/agentest/pull/257), [#228](https://github.com/srpadmanabhuni/agentest/pull/228) |
+| [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) · ★ 55 | [#466](https://github.com/srpadmanabhuni/agentest/pull/466), [#348](https://github.com/srpadmanabhuni/agentest/pull/348), [#341](https://github.com/srpadmanabhuni/agentest/pull/341), [#330](https://github.com/srpadmanabhuni/agentest/pull/330), [#257](https://github.com/srpadmanabhuni/agentest/pull/257), [#228](https://github.com/srpadmanabhuni/agentest/pull/228) |
+| [brekkylab/virtx](https://github.com/brekkylab/virtx) · ★ 55 | [#406](https://github.com/brekkylab/virtx/pull/406) |
 | [Copperpour/Copperpour](https://github.com/Copperpour/Copperpour) · ★ 51 | [#898](https://github.com/Copperpour/Copperpour/pull/898), [#545](https://github.com/Copperpour/Copperpour/pull/545) |
 | [Jstar269/Nakagawa-Recomp](https://github.com/Jstar269/Nakagawa-Recomp) · ★ 51 | [#2700](https://github.com/Jstar269/Nakagawa-Recomp/pull/2700) |
 | [gyldlab/keld](https://github.com/gyldlab/keld) · ★ 50 | [#1086](https://github.com/gyldlab/keld/pull/1086) |
 | [shiv3/ocpp-cp-simulator](https://github.com/shiv3/ocpp-cp-simulator) · ★ 49 | [#635](https://github.com/shiv3/ocpp-cp-simulator/pull/635) |
 | [petertzy/markdown-reader](https://github.com/petertzy/markdown-reader) · ★ 48 | [#472](https://github.com/petertzy/markdown-reader/pull/472), [#461](https://github.com/petertzy/markdown-reader/pull/461), [#445](https://github.com/petertzy/markdown-reader/pull/445) |
+| [endercodezz/BYDLO](https://github.com/endercodezz/BYDLO) · ★ 47 | [#470](https://github.com/endercodezz/BYDLO/pull/470), [#460](https://github.com/endercodezz/BYDLO/pull/460), [#431](https://github.com/endercodezz/BYDLO/pull/431) |
 | [codepiyusss/open_source_issue_contribution](https://github.com/codepiyusss/open_source_issue_contribution) · ★ 46 | [#170](https://github.com/codepiyusss/open_source_issue_contribution/pull/170), [#161](https://github.com/codepiyusss/open_source_issue_contribution/pull/161), [#159](https://github.com/codepiyusss/open_source_issue_contribution/pull/159), [#160](https://github.com/codepiyusss/open_source_issue_contribution/pull/160), [#154](https://github.com/codepiyusss/open_source_issue_contribution/pull/154), [#141](https://github.com/codepiyusss/open_source_issue_contribution/pull/141), [#133](https://github.com/codepiyusss/open_source_issue_contribution/pull/133), [#134](https://github.com/codepiyusss/open_source_issue_contribution/pull/134), [#51](https://github.com/codepiyusss/open_source_issue_contribution/pull/51) |
 | [anoopcodehack/DevBoard](https://github.com/anoopcodehack/DevBoard) · ★ 46 | [#693](https://github.com/anoopcodehack/DevBoard/pull/693) |
-| [endercodezz/BYDLO](https://github.com/endercodezz/BYDLO) · ★ 45 | [#470](https://github.com/endercodezz/BYDLO/pull/470), [#460](https://github.com/endercodezz/BYDLO/pull/460), [#431](https://github.com/endercodezz/BYDLO/pull/431) |
 | [8f4e/8f4e](https://github.com/8f4e/8f4e) · ★ 45 | [#1142](https://github.com/8f4e/8f4e/pull/1142) |
 | [gabe-santana/arkdraw](https://github.com/gabe-santana/arkdraw) · ★ 45 | [#68](https://github.com/gabe-santana/arkdraw/pull/68) |
-| [kingrishabdugar/fizzdoc](https://github.com/kingrishabdugar/fizzdoc) · ★ 43 | [#166](https://github.com/kingrishabdugar/fizzdoc/pull/166), [#160](https://github.com/kingrishabdugar/fizzdoc/pull/160) |
+| [kingrishabdugar/fizzdoc](https://github.com/kingrishabdugar/fizzdoc) · ★ 44 | [#166](https://github.com/kingrishabdugar/fizzdoc/pull/166), [#160](https://github.com/kingrishabdugar/fizzdoc/pull/160) |
 | [boromat/polanon](https://github.com/boromat/polanon) · ★ 43 | [#5](https://github.com/boromat/polanon/pull/5) |
 | [veritaware/Besprited](https://github.com/veritaware/Besprited) · ★ 43 | [#346](https://github.com/veritaware/Besprited/pull/346) |
+| [elevchyt/openwar3](https://github.com/elevchyt/openwar3) · ★ 42 | [#312](https://github.com/elevchyt/openwar3/pull/312) |
 | [necoz-oss/changelog-bot](https://github.com/necoz-oss/changelog-bot) · ★ 42 | [#272](https://github.com/necoz-oss/changelog-bot/pull/272) |
+| [palavido-dev/gratis-gis](https://github.com/palavido-dev/gratis-gis) · ★ 42 | [#895](https://github.com/palavido-dev/gratis-gis/pull/895) |
 | [openslop/openslop](https://github.com/openslop/openslop) · ★ 41 | [#1165](https://github.com/openslop/openslop/pull/1165), [#1151](https://github.com/openslop/openslop/pull/1151), [#1120](https://github.com/openslop/openslop/pull/1120), [#1014](https://github.com/openslop/openslop/pull/1014) |
 | [davideast/pyric](https://github.com/davideast/pyric) · ★ 41 | [#2102](https://github.com/davideast/pyric/pull/2102) |
 | [mapitman/mdview](https://github.com/mapitman/mdview) · ★ 41 | [#61](https://github.com/mapitman/mdview/pull/61) |
 | [StudentSuite/StudyMap](https://github.com/StudentSuite/StudyMap) · ★ 40 | [#329](https://github.com/StudentSuite/StudyMap/pull/329), [#305](https://github.com/StudentSuite/StudyMap/pull/305), [#302](https://github.com/StudentSuite/StudyMap/pull/302) |
 | [Krish6115/GitKitty](https://github.com/Krish6115/GitKitty) · ★ 40 | [#16](https://github.com/Krish6115/GitKitty/pull/16) |
 | [LinkNacional/WHMCS-WhatsApp-API-Notifications-open-source](https://github.com/LinkNacional/WHMCS-WhatsApp-API-Notifications-open-source) · ★ 40 | [#162](https://github.com/LinkNacional/WHMCS-WhatsApp-API-Notifications-open-source/pull/162) |
-| [palavido-dev/gratis-gis](https://github.com/palavido-dev/gratis-gis) · ★ 40 | [#895](https://github.com/palavido-dev/gratis-gis/pull/895) |
 | [rotorflight/rotorflight-lua-ethos-suite](https://github.com/rotorflight/rotorflight-lua-ethos-suite) · ★ 38 | [#2793](https://github.com/rotorflight/rotorflight-lua-ethos-suite/pull/2793), [#2685](https://github.com/rotorflight/rotorflight-lua-ethos-suite/pull/2685), [#2736](https://github.com/rotorflight/rotorflight-lua-ethos-suite/pull/2736), [#2686](https://github.com/rotorflight/rotorflight-lua-ethos-suite/pull/2686), [#2734](https://github.com/rotorflight/rotorflight-lua-ethos-suite/pull/2734), [#2654](https://github.com/rotorflight/rotorflight-lua-ethos-suite/pull/2654) |
 | [carlos-emr/carlos](https://github.com/carlos-emr/carlos) · ★ 38 | [#5799](https://github.com/carlos-emr/carlos/pull/5799) |
-| [elevchyt/openwar3](https://github.com/elevchyt/openwar3) · ★ 38 | [#312](https://github.com/elevchyt/openwar3/pull/312) |
 | [sanda0/vps_pilot](https://github.com/sanda0/vps_pilot) · ★ 38 | [#140](https://github.com/sanda0/vps_pilot/pull/140) |
 | [hololinked-dev/hololinked](https://github.com/hololinked-dev/hololinked) · ★ 37 | [#225](https://github.com/hololinked-dev/hololinked/pull/225) |
 | [rajveer43/VeloxQuant-MLX](https://github.com/rajveer43/VeloxQuant-MLX) · ★ 37 | [#962](https://github.com/rajveer43/VeloxQuant-MLX/pull/962) |
 | [speedyk-005/yasbd-lib](https://github.com/speedyk-005/yasbd-lib) · ★ 37 | [#399](https://github.com/speedyk-005/yasbd-lib/pull/399) |
 | [maiychrus25/OpenCoop-DX-OS](https://github.com/maiychrus25/OpenCoop-DX-OS) · ★ 36 | [#118](https://github.com/maiychrus25/OpenCoop-DX-OS/pull/118) |
-| [rootsiemen/loophole](https://github.com/rootsiemen/loophole) · ★ 34 | [#280](https://github.com/rootsiemen/loophole/pull/280), [#241](https://github.com/rootsiemen/loophole/pull/241), [#240](https://github.com/rootsiemen/loophole/pull/240), [#235](https://github.com/rootsiemen/loophole/pull/235), [#196](https://github.com/rootsiemen/loophole/pull/196), [#188](https://github.com/rootsiemen/loophole/pull/188), [#176](https://github.com/rootsiemen/loophole/pull/176), [#140](https://github.com/rootsiemen/loophole/pull/140), [#139](https://github.com/rootsiemen/loophole/pull/139), [#132](https://github.com/rootsiemen/loophole/pull/132), [#137](https://github.com/rootsiemen/loophole/pull/137), [#135](https://github.com/rootsiemen/loophole/pull/135), [#133](https://github.com/rootsiemen/loophole/pull/133), [#126](https://github.com/rootsiemen/loophole/pull/126) |
+| [rootsiemen/loophalt](https://github.com/rootsiemen/loophalt) · ★ 34 | [#322](https://github.com/rootsiemen/loophalt/pull/322), [#242](https://github.com/rootsiemen/loophalt/pull/242), [#280](https://github.com/rootsiemen/loophalt/pull/280), [#241](https://github.com/rootsiemen/loophalt/pull/241), [#240](https://github.com/rootsiemen/loophalt/pull/240), [#235](https://github.com/rootsiemen/loophalt/pull/235), [#196](https://github.com/rootsiemen/loophalt/pull/196), [#188](https://github.com/rootsiemen/loophalt/pull/188), [#176](https://github.com/rootsiemen/loophalt/pull/176), [#140](https://github.com/rootsiemen/loophalt/pull/140), [#139](https://github.com/rootsiemen/loophalt/pull/139), [#132](https://github.com/rootsiemen/loophalt/pull/132), [#137](https://github.com/rootsiemen/loophalt/pull/137), [#135](https://github.com/rootsiemen/loophalt/pull/135), [#133](https://github.com/rootsiemen/loophalt/pull/133), [#126](https://github.com/rootsiemen/loophalt/pull/126) |
 | [jupyter-infra/jupyter-k8s](https://github.com/jupyter-infra/jupyter-k8s) · ★ 34 | [#506](https://github.com/jupyter-infra/jupyter-k8s/pull/506) |
 | [MobilityData/mobility-feed-api](https://github.com/MobilityData/mobility-feed-api) · ★ 33 | [#1893](https://github.com/MobilityData/mobility-feed-api/pull/1893) |
 | [albiexai/synth-city](https://github.com/albiexai/synth-city) · ★ 32 | [#532](https://github.com/albiexai/synth-city/pull/532) |
@@ -248,12 +251,12 @@
 | [incyashraj/krate](https://github.com/incyashraj/krate) · ★ 29 | [#79](https://github.com/incyashraj/krate/pull/79), [#78](https://github.com/incyashraj/krate/pull/78) |
 | [laaielichter/Reverseport](https://github.com/laaielichter/Reverseport) · ★ 29 | [#178](https://github.com/laaielichter/Reverseport/pull/178), [#179](https://github.com/laaielichter/Reverseport/pull/179) |
 | [iftechfoundation/ifdb](https://github.com/iftechfoundation/ifdb) · ★ 29 | [#1476](https://github.com/iftechfoundation/ifdb/pull/1476) |
+| [daniel-ospina/tortoise](https://github.com/daniel-ospina/tortoise) · ★ 28 | [#12516](https://github.com/daniel-ospina/tortoise/pull/12516) |
 | [mathiasrw/rexreplace](https://github.com/mathiasrw/rexreplace) · ★ 28 | [#737](https://github.com/mathiasrw/rexreplace/pull/737) |
 | [rtulip/haystack](https://github.com/rtulip/haystack) · ★ 28 | [#244](https://github.com/rtulip/haystack/pull/244) |
 | [glsec/glsec](https://github.com/glsec/glsec) · ★ 27 | [#1367](https://github.com/glsec/glsec/pull/1367), [#864](https://github.com/glsec/glsec/pull/864) |
 | [richshaw/OpenSignup](https://github.com/richshaw/OpenSignup) · ★ 27 | [#497](https://github.com/richshaw/OpenSignup/pull/497), [#395](https://github.com/richshaw/OpenSignup/pull/395) |
 | [Sealjay/mcp-whatsapp](https://github.com/Sealjay/mcp-whatsapp) · ★ 27 | [#117](https://github.com/Sealjay/mcp-whatsapp/pull/117), [#115](https://github.com/Sealjay/mcp-whatsapp/pull/115) |
-| [daniel-ospina/tortoise](https://github.com/daniel-ospina/tortoise) · ★ 27 | [#12516](https://github.com/daniel-ospina/tortoise/pull/12516) |
 | [kernelshard/expose](https://github.com/kernelshard/expose) · ★ 27 | [#120](https://github.com/kernelshard/expose/pull/120) |
 | [getsotto/sotto](https://github.com/getsotto/sotto) · ★ 26 | [#819](https://github.com/getsotto/sotto/pull/819), [#638](https://github.com/getsotto/sotto/pull/638) |
 | [memtomem/memtomem](https://github.com/memtomem/memtomem) · ★ 26 | [#3547](https://github.com/memtomem/memtomem/pull/3547), [#3521](https://github.com/memtomem/memtomem/pull/3521) |
@@ -267,17 +270,17 @@
 | [pbufio/pbuf-registry](https://github.com/pbufio/pbuf-registry) · ★ 23 | [#58](https://github.com/pbufio/pbuf-registry/pull/58) |
 | [webdriverio/desktop-mobile](https://github.com/webdriverio/desktop-mobile) · ★ 23 | [#1065](https://github.com/webdriverio/desktop-mobile/pull/1065) |
 | [RhinoLink-Tech/data-fabric](https://github.com/RhinoLink-Tech/data-fabric) · ★ 22 | [#632](https://github.com/RhinoLink-Tech/data-fabric/pull/632), [#627](https://github.com/RhinoLink-Tech/data-fabric/pull/627), [#626](https://github.com/RhinoLink-Tech/data-fabric/pull/626), [#625](https://github.com/RhinoLink-Tech/data-fabric/pull/625), [#622](https://github.com/RhinoLink-Tech/data-fabric/pull/622), [#620](https://github.com/RhinoLink-Tech/data-fabric/pull/620), [#617](https://github.com/RhinoLink-Tech/data-fabric/pull/617), [#615](https://github.com/RhinoLink-Tech/data-fabric/pull/615), [#616](https://github.com/RhinoLink-Tech/data-fabric/pull/616), [#614](https://github.com/RhinoLink-Tech/data-fabric/pull/614), [#619](https://github.com/RhinoLink-Tech/data-fabric/pull/619), [#613](https://github.com/RhinoLink-Tech/data-fabric/pull/613), [#609](https://github.com/RhinoLink-Tech/data-fabric/pull/609), [#611](https://github.com/RhinoLink-Tech/data-fabric/pull/611), [#604](https://github.com/RhinoLink-Tech/data-fabric/pull/604), [#601](https://github.com/RhinoLink-Tech/data-fabric/pull/601), [#599](https://github.com/RhinoLink-Tech/data-fabric/pull/599), [#589](https://github.com/RhinoLink-Tech/data-fabric/pull/589), [#588](https://github.com/RhinoLink-Tech/data-fabric/pull/588), [#509](https://github.com/RhinoLink-Tech/data-fabric/pull/509) |
-| [DarkWorldCoder/market-mirror](https://github.com/DarkWorldCoder/market-mirror) · ★ 22 | [#903](https://github.com/DarkWorldCoder/market-mirror/pull/903), [#901](https://github.com/DarkWorldCoder/market-mirror/pull/901), [#900](https://github.com/DarkWorldCoder/market-mirror/pull/900), [#897](https://github.com/DarkWorldCoder/market-mirror/pull/897), [#896](https://github.com/DarkWorldCoder/market-mirror/pull/896), [#819](https://github.com/DarkWorldCoder/market-mirror/pull/819), [#209](https://github.com/DarkWorldCoder/market-mirror/pull/209), [#206](https://github.com/DarkWorldCoder/market-mirror/pull/206) |
+| [DarkWorldCoder/market-mirror](https://github.com/DarkWorldCoder/market-mirror) · ★ 22 | [#911](https://github.com/DarkWorldCoder/market-mirror/pull/911), [#903](https://github.com/DarkWorldCoder/market-mirror/pull/903), [#901](https://github.com/DarkWorldCoder/market-mirror/pull/901), [#900](https://github.com/DarkWorldCoder/market-mirror/pull/900), [#897](https://github.com/DarkWorldCoder/market-mirror/pull/897), [#896](https://github.com/DarkWorldCoder/market-mirror/pull/896), [#819](https://github.com/DarkWorldCoder/market-mirror/pull/819), [#209](https://github.com/DarkWorldCoder/market-mirror/pull/209), [#206](https://github.com/DarkWorldCoder/market-mirror/pull/206) |
 | [finos/open-resource-broker](https://github.com/finos/open-resource-broker) · ★ 22 | [#667](https://github.com/finos/open-resource-broker/pull/667) |
 | [neralabs/rerail](https://github.com/neralabs/rerail) · ★ 22 | [#1001](https://github.com/neralabs/rerail/pull/1001) |
 | [thomhurst/Respire](https://github.com/thomhurst/Respire) · ★ 22 | [#2638](https://github.com/thomhurst/Respire/pull/2638) |
 | [tacular-omics/peptacular](https://github.com/tacular-omics/peptacular) · ★ 21 | [#96](https://github.com/tacular-omics/peptacular/pull/96), [#95](https://github.com/tacular-omics/peptacular/pull/95), [#80](https://github.com/tacular-omics/peptacular/pull/80) |
 | [CodeGirlsInc/FrieghtFlow](https://github.com/CodeGirlsInc/FrieghtFlow) · ★ 21 | [#1905](https://github.com/CodeGirlsInc/FrieghtFlow/pull/1905) |
 | [cris-achiardi/weave-ds-template](https://github.com/cris-achiardi/weave-ds-template) · ★ 21 | [#47](https://github.com/cris-achiardi/weave-ds-template/pull/47) |
+| [agentsmith-tools/maintainer-agent](https://github.com/agentsmith-tools/maintainer-agent) · ★ 20 | [#313](https://github.com/agentsmith-tools/maintainer-agent/pull/313), [#300](https://github.com/agentsmith-tools/maintainer-agent/pull/300), [#302](https://github.com/agentsmith-tools/maintainer-agent/pull/302), [#301](https://github.com/agentsmith-tools/maintainer-agent/pull/301), [#299](https://github.com/agentsmith-tools/maintainer-agent/pull/299), [#285](https://github.com/agentsmith-tools/maintainer-agent/pull/285), [#243](https://github.com/agentsmith-tools/maintainer-agent/pull/243), [#238](https://github.com/agentsmith-tools/maintainer-agent/pull/238), [#232](https://github.com/agentsmith-tools/maintainer-agent/pull/232), [#231](https://github.com/agentsmith-tools/maintainer-agent/pull/231), [#237](https://github.com/agentsmith-tools/maintainer-agent/pull/237), [#242](https://github.com/agentsmith-tools/maintainer-agent/pull/242), [#241](https://github.com/agentsmith-tools/maintainer-agent/pull/241), [#240](https://github.com/agentsmith-tools/maintainer-agent/pull/240), [#212](https://github.com/agentsmith-tools/maintainer-agent/pull/212), [#211](https://github.com/agentsmith-tools/maintainer-agent/pull/211) |
 | [baipix/baipix](https://github.com/baipix/baipix) · ★ 20 | [#795](https://github.com/baipix/baipix/pull/795), [#757](https://github.com/baipix/baipix/pull/757) |
 | [Raven-Scout/Scout](https://github.com/Raven-Scout/Scout) · ★ 20 | [#426](https://github.com/Raven-Scout/Scout/pull/426) |
 | [windsorcli/cli](https://github.com/windsorcli/cli) · ★ 20 | [#3547](https://github.com/windsorcli/cli/pull/3547) |
-| [agentsmith-tools/maintainer-agent](https://github.com/agentsmith-tools/maintainer-agent) · ★ 19 | [#313](https://github.com/agentsmith-tools/maintainer-agent/pull/313), [#300](https://github.com/agentsmith-tools/maintainer-agent/pull/300), [#302](https://github.com/agentsmith-tools/maintainer-agent/pull/302), [#301](https://github.com/agentsmith-tools/maintainer-agent/pull/301), [#299](https://github.com/agentsmith-tools/maintainer-agent/pull/299), [#285](https://github.com/agentsmith-tools/maintainer-agent/pull/285), [#243](https://github.com/agentsmith-tools/maintainer-agent/pull/243), [#238](https://github.com/agentsmith-tools/maintainer-agent/pull/238), [#232](https://github.com/agentsmith-tools/maintainer-agent/pull/232), [#231](https://github.com/agentsmith-tools/maintainer-agent/pull/231), [#237](https://github.com/agentsmith-tools/maintainer-agent/pull/237), [#242](https://github.com/agentsmith-tools/maintainer-agent/pull/242), [#241](https://github.com/agentsmith-tools/maintainer-agent/pull/241), [#240](https://github.com/agentsmith-tools/maintainer-agent/pull/240), [#212](https://github.com/agentsmith-tools/maintainer-agent/pull/212), [#211](https://github.com/agentsmith-tools/maintainer-agent/pull/211) |
 | [dzkchen/oh-my-diff](https://github.com/dzkchen/oh-my-diff) · ★ 19 | [#522](https://github.com/dzkchen/oh-my-diff/pull/522), [#442](https://github.com/dzkchen/oh-my-diff/pull/442) |
 | [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) · ★ 19 | [#778](https://github.com/BistaDinesh03/critique/pull/778) |
 | [catalyst-cooperative/pudl-archiver](https://github.com/catalyst-cooperative/pudl-archiver) · ★ 19 | [#1473](https://github.com/catalyst-cooperative/pudl-archiver/pull/1473) |
@@ -292,10 +295,10 @@
 | [innovayse/hostpanel](https://github.com/innovayse/hostpanel) · ★ 18 | [#583](https://github.com/innovayse/hostpanel/pull/583) |
 | [jimp-dev/bmp-ts](https://github.com/jimp-dev/bmp-ts) · ★ 18 | [#33](https://github.com/jimp-dev/bmp-ts/pull/33) |
 | [MAKHMUDuz/melyar](https://github.com/MAKHMUDuz/melyar) · ★ 18 | [#15](https://github.com/MAKHMUDuz/melyar/pull/15) |
+| [mholzi/quizify](https://github.com/mholzi/quizify) · ★ 18 | [#1068](https://github.com/mholzi/quizify/pull/1068) |
 | [open-devops-agent/open-devops-agent](https://github.com/open-devops-agent/open-devops-agent) · ★ 18 | [#237](https://github.com/open-devops-agent/open-devops-agent/pull/237) |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) · ★ 17 | [#547](https://github.com/zabuton-app/meguri/pull/547), [#537](https://github.com/zabuton-app/meguri/pull/537), [#447](https://github.com/zabuton-app/meguri/pull/447), [#359](https://github.com/zabuton-app/meguri/pull/359) |
 | [btclib-org/btclib-node](https://github.com/btclib-org/btclib-node) · ★ 17 | [#2482](https://github.com/btclib-org/btclib-node/pull/2482), [#2501](https://github.com/btclib-org/btclib-node/pull/2501) |
-| [mholzi/quizify](https://github.com/mholzi/quizify) · ★ 17 | [#1068](https://github.com/mholzi/quizify/pull/1068) |
 | [Shinobi-Open-Source-Academy/sos-academy-platform](https://github.com/Shinobi-Open-Source-Academy/sos-academy-platform) · ★ 17 | [#239](https://github.com/Shinobi-Open-Source-Academy/sos-academy-platform/pull/239) |
 | [theluckystrike/tab-suspender-chrome-extension](https://github.com/theluckystrike/tab-suspender-chrome-extension) · ★ 17 | [#22](https://github.com/theluckystrike/tab-suspender-chrome-extension/pull/22) |
 | [Erfouni/solidworks-GPT-plugin](https://github.com/Erfouni/solidworks-GPT-plugin) · ★ 16 | [#23](https://github.com/Erfouni/solidworks-GPT-plugin/pull/23) |
@@ -317,6 +320,7 @@
 | [marstr/baronial](https://github.com/marstr/baronial) · ★ 13 | [#132](https://github.com/marstr/baronial/pull/132), [#131](https://github.com/marstr/baronial/pull/131), [#130](https://github.com/marstr/baronial/pull/130) |
 | [dfa1/rocksdb-ffm](https://github.com/dfa1/rocksdb-ffm) · ★ 13 | [#356](https://github.com/dfa1/rocksdb-ffm/pull/356) |
 | [minorcell/spider](https://github.com/minorcell/spider) · ★ 13 | [#82](https://github.com/minorcell/spider/pull/82) |
+| [openfoodfacts/power-user-script](https://github.com/openfoodfacts/power-user-script) · ★ 13 | [#137](https://github.com/openfoodfacts/power-user-script/pull/137) |
 | [Revadike/SteamKey.Trade](https://github.com/Revadike/SteamKey.Trade) · ★ 13 | [#322](https://github.com/Revadike/SteamKey.Trade/pull/322) |
 | [Sekelenao/Flinkboot](https://github.com/Sekelenao/Flinkboot) · ★ 13 | [#363](https://github.com/Sekelenao/Flinkboot/pull/363) |
 | [Stellenbosch-Technologies/rhebok](https://github.com/Stellenbosch-Technologies/rhebok) · ★ 13 | [#111](https://github.com/Stellenbosch-Technologies/rhebok/pull/111) |
@@ -357,6 +361,7 @@
 | [thexjs/x](https://github.com/thexjs/x) · ★ 8 | [#324](https://github.com/thexjs/x/pull/324), [#322](https://github.com/thexjs/x/pull/322), [#309](https://github.com/thexjs/x/pull/309) |
 | [aware-aeco/aware](https://github.com/aware-aeco/aware) · ★ 8 | [#897](https://github.com/aware-aeco/aware/pull/897), [#827](https://github.com/aware-aeco/aware/pull/827) |
 | [gethardcount/hardcount](https://github.com/gethardcount/hardcount) · ★ 8 | [#1716](https://github.com/gethardcount/hardcount/pull/1716), [#1115](https://github.com/gethardcount/hardcount/pull/1115) |
+| [Haseeb-MernStack/commune](https://github.com/Haseeb-MernStack/commune) · ★ 8 | [#433](https://github.com/Haseeb-MernStack/commune/pull/433) |
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) · ★ 8 | [#328](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/328) |
 | [Jtachan/DnD-5.5-Spells-ES](https://github.com/Jtachan/DnD-5.5-Spells-ES) · ★ 8 | [#67](https://github.com/Jtachan/DnD-5.5-Spells-ES/pull/67) |
 | [mistersilver-uk/fabricate](https://github.com/mistersilver-uk/fabricate) · ★ 8 | [#2507](https://github.com/mistersilver-uk/fabricate/pull/2507) |
@@ -524,5 +529,5 @@
 
 </details>
 
-_Updated 2026-11-30 (UTC) by a scheduled GitHub Action._
+_Updated 2026-12-01 (UTC) by a scheduled GitHub Action._
 <!-- contributions:end -->
