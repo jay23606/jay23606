@@ -2,8 +2,12 @@ name: Update merged contributions
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17 12 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update-merged-contributions
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -13,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Test contribution updater
+        run: python3 -m unittest discover -s tests -v
 
       - name: Refresh the merged contributions list
         env:
