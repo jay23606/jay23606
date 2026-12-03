@@ -135,8 +135,15 @@ def merged_prs() -> list[dict]:
     count, prs = _search_prs(SEARCH_QUERY)
     if count <= MAX_SEARCH_RESULTS:
         return prs
-    # GitHub launched in 2008; date windows avoid Search's 1,000-result ceiling.
-    return _fetch_date_range(date(2008, 1, 1), datetime.now(timezone.utc).date())
+    # Search is capped at 1,000 results. Start with yearly windows to minimize
+    # additional count probes, recursively splitting only unusually dense years.
+    today = datetime.now(timezone.utc).date()
+    results = []
+    for year in range(2008, today.year + 1):
+        start = date(year, 1, 1)
+        end = min(date(year, 12, 31), today)
+        results.extend(_fetch_date_range(start, end))
+    return results
 
 
 def cell(text: str) -> str:
