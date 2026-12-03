@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Rewrite the contributions section of this profile README from GitHub search: merged pull requests into
-repositories that are neither the author's nor the employer's. Repositories are sorted by stars, highest first.
-Runs daily in GitHub Actions. Standard library only."""
+"""Rewrite this profile README's merged-contributions section with GitHub GraphQL.
+
+The scheduled workflow runs daily. PR pages include repository star counts, avoiding
+one separate API request per repository. Standard library only.
+"""
 from __future__ import annotations
 
 import argparse
@@ -9,30 +11,132 @@ import json
 import re
 import subprocess
 import sys
+import time
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 AUTHOR = "jay23606"
 EXCLUDE = ["-user:jay23606", "-org:UltraSignup1"]  # own repositories, and the employer's organisation
+SEARCH_QUERY = f"is:pr is:merged author:{AUTHOR} {' '.join(EXCLUDE)}"
+MAX_SEARCH_RESULTS = 1000  # GitHub search's result cap
+RETRY_DELAYS = (30, 60, 120)
+GRAPHQL_QUERY = """
+query($searchQuery: String!, $cursor: String) {
+  search(query: $searchQuery, type: ISSUE, first: 100, after: $cursor) {
+    issueCount
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      ... on PullRequest {
+        number
+        title
+        url
+        closedAt
+        repository {
+          nameWithOwner
+          stargazerCount
+        }
+      }
+    }
+  }
+}
+"""
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 TOP = 5  # repositories named in the summary line
 README = Path(__file__).resolve().parent.parent / "README.md"
 
 
-def merged_prs() -> list:
-    cmd = ["gh", "search", "prs", "--author", AUTHOR, "--merged", "--limit", "1000",
-           "--json", "repository,number,title,url,closedAt", "--", *EXCLUDE]
-    result = subprocess.run(cmd, capture_output=True, text=True, check=True)
-    return json.loads(result.stdout or "[]")
+def _is_rate_limit_error(message: str) -> bool:
+    lowered = message.lower()
+    return "rate limit" in lowered or "abuse detection" in lowered
 
 
-def stars(full: str):
-    """Stargazer count, or None when GitHub will not say (a deleted or renamed repository)."""
-    result = subprocess.run(["gh", "api", f"repos/{full}", "--jq", ".stargazers_count"],
-                            capture_output=True, text=True)
-    text = result.stdout.strip()
-    return int(text) if result.returncode == 0 and text.isdigit() else None
+def _graphql_page(cmd: list[str]) -> dict:
+    """Run one GraphQL page, retrying rate limits and preserving useful CLI errors."""
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        result = subprocess.run(cmd, capture_output=True, text=True)
+        if result.returncode == 0:
+            try:
+                payload = json.loads(result.stdout or "{}")
+            except json.JSONDecodeError as exc:
+                raise RuntimeError("GitHub GraphQL returned invalid JSON") from exc
+            errors = payload.get("errors") or []
+            if errors:
+                detail = "; ".join(error.get("message", str(error)) for error in errors)
+                if _is_rate_limit_error(detail) and attempt < len(RETRY_DELAYS):
+                    delay = RETRY_DELAYS[attempt]
+                    print(f"GitHub rate limit reached; retrying in {delay}s.", file=sys.stderr)
+                    time.sleep(delay)
+                    continue
+                raise RuntimeError(f"GitHub GraphQL query failed: {detail}")
+            return payload
+
+        detail = (result.stderr or result.stdout).strip() or f"exit code {result.returncode}"
+        if _is_rate_limit_error(detail) and attempt < len(RETRY_DELAYS):
+            delay = RETRY_DELAYS[attempt]
+            print(f"GitHub rate limit reached; retrying in {delay}s.", file=sys.stderr)
+            time.sleep(delay)
+            continue
+        raise RuntimeError(f"GitHub GraphQL request failed: {detail}")
+    raise AssertionError("unreachable")
+
+
+def _search_prs(search_query: str) -> tuple[int, list[dict]]:
+    """Fetch one search result, splitting responsibility to caller above 1,000."""
+    prs = []
+    cursor = None
+    expected_count = None
+    while True:
+        cmd = ["gh", "api", "graphql", "-f", f"query={GRAPHQL_QUERY}",
+               "-F", f"searchQuery={search_query}"]
+        if cursor is not None:
+            cmd.extend(["-F", f"cursor={cursor}"])
+        payload = _graphql_page(cmd)
+        try:
+            search = payload["data"]["search"]
+            page_info = search["pageInfo"]
+        except (KeyError, TypeError) as exc:
+            raise RuntimeError("GitHub GraphQL response omitted search pagination data") from exc
+
+        if expected_count is None:
+            expected_count = search.get("issueCount", 0)
+            if expected_count > MAX_SEARCH_RESULTS:
+                return expected_count, []
+        prs.extend(pr for pr in search.get("nodes", []) if pr is not None)
+        if not page_info.get("hasNextPage"):
+            return expected_count or 0, prs
+
+        next_cursor = page_info.get("endCursor")
+        if not next_cursor or next_cursor == cursor:
+            raise RuntimeError("GitHub GraphQL returned an invalid pagination cursor")
+        cursor = next_cursor
+
+
+def _fetch_date_range(start: date, end: date) -> list[dict]:
+    """Fetch a bounded date window, recursively splitting windows over search's cap."""
+    query = f"{SEARCH_QUERY} merged:{start.isoformat()}..{end.isoformat()}"
+    count, prs = _search_prs(query)
+    if count <= MAX_SEARCH_RESULTS:
+        return prs
+    if start >= end:
+        raise RuntimeError(
+            f"A single-day GitHub search still contains {count} merged PRs; "
+            "cannot safely retrieve the complete history."
+        )
+    midpoint = start + (end - start) // 2
+    return (
+        _fetch_date_range(start, midpoint)
+        + _fetch_date_range(midpoint + timedelta(days=1), end)
+    )
+
+
+def merged_prs() -> list[dict]:
+    """Fetch every merged PR in GraphQL batches, partitioning beyond 1,000 results."""
+    count, prs = _search_prs(SEARCH_QUERY)
+    if count <= MAX_SEARCH_RESULTS:
+        return prs
+    # GitHub launched in 2008; date windows avoid Search's 1,000-result ceiling.
+    return _fetch_date_range(date(2008, 1, 1), datetime.now(timezone.utc).date())
 
 
 def cell(text: str) -> str:
@@ -56,9 +160,16 @@ def section(prs: list) -> str:
     if not prs:
         return "No merged pull requests found yet."
     by_repo = defaultdict(list)
+    star_counts = {}
     for pr in prs:
-        by_repo[pr["repository"]["nameWithOwner"]].append(pr)
-    star_counts = {r: stars(r) for r in by_repo}
+        repository = pr.get("repository") or {}
+        repo_name = repository.get("nameWithOwner")
+        if not repo_name:
+            continue
+        by_repo[repo_name].append(pr)
+        star_counts[repo_name] = repository.get("stargazerCount")
+    if not by_repo:
+        return "No merged pull requests found yet."
     repos = sorted(by_repo, key=lambda r: (-(star_counts[r] or 0), -len(by_repo[r]), r.lower()))
     top = ", ".join(repo_cell(r, star_counts[r]) for r in repos[:TOP])
     rows = []
