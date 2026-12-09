@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -130,8 +131,54 @@ def _fetch_date_range(start: date, end: date) -> list[dict]:
     )
 
 
+GITLAB_QUERY = """
+query($cursor: String) {
+  currentUser {
+    authoredMergeRequests(state: merged, first: 100, after: $cursor) {
+      pageInfo { hasNextPage endCursor }
+      nodes { iid webUrl mergedAt project { fullPath visibility starCount } }
+    }
+  }
+}
+"""
+
+
+def gitlab_merged() -> list[dict]:
+    """Merged GitLab merge requests on public projects, shaped like the GitHub rows. Needs GITLAB_TOKEN; without it, none."""
+    if not os.environ.get("GITLAB_TOKEN"):
+        return []
+    rows, cursor = [], None
+    while True:
+        cmd = ["glab", "api", "graphql", "-f", f"query={GITLAB_QUERY}"]
+        if cursor:
+            cmd += ["-f", f"cursor={cursor}"]
+        out = subprocess.run(cmd, capture_output=True, text=True, check=True).stdout
+        block = json.loads(out)["data"]["currentUser"]["authoredMergeRequests"]
+        for node in block["nodes"]:
+            project = node["project"]
+            if project.get("visibility") != "public":
+                continue  # private projects never appear in a public README
+            rows.append({
+                "number": node["iid"],
+                "url": node["webUrl"],
+                "closedAt": node["mergedAt"],
+                "repository": {
+                    "nameWithOwner": project["fullPath"],
+                    "stargazerCount": project.get("starCount"),
+                    "url": f"https://gitlab.com/{project['fullPath']}",
+                },
+            })
+        if not block["pageInfo"]["hasNextPage"]:
+            return rows
+        cursor = block["pageInfo"]["endCursor"]
+
+
 def merged_prs() -> list[dict]:
-    """Fetch every merged PR in GraphQL batches, partitioning beyond 1,000 results."""
+    """Fetch every merged PR in GraphQL batches, partitioning beyond 1,000 results, then add GitLab merge requests."""
+    return _github_merged_prs() + gitlab_merged()
+
+
+def _github_merged_prs() -> list[dict]:
     count, prs = _search_prs(SEARCH_QUERY)
     if count <= MAX_SEARCH_RESULTS:
         return prs
@@ -156,10 +203,10 @@ BADGES = {  # repository -> badge shown in its row of the table
 }
 
 
-def repo_cell(full: str, count) -> str:
+def repo_cell(full: str, count, url: str = None) -> str:
     stars_text = f" · ★ {count:,}" if count is not None else ""
     badge = f" {BADGES[full]}" if full in BADGES else ""
-    return f"[{full}](https://github.com/{full}){stars_text}{badge}"
+    return f"[{full}]({url or 'https://github.com/' + full}){stars_text}{badge}"
 
 
 def section(prs: list) -> str:
@@ -168,6 +215,7 @@ def section(prs: list) -> str:
         return "No merged pull requests found yet."
     by_repo = defaultdict(list)
     star_counts = {}
+    repo_urls = {}
     for pr in prs:
         repository = pr.get("repository") or {}
         repo_name = repository.get("nameWithOwner")
@@ -175,15 +223,16 @@ def section(prs: list) -> str:
             continue
         by_repo[repo_name].append(pr)
         star_counts[repo_name] = repository.get("stargazerCount")
+        repo_urls[repo_name] = repository.get("url")
     if not by_repo:
         return "No merged pull requests found yet."
     repos = sorted(by_repo, key=lambda r: (-(star_counts[r] or 0), -len(by_repo[r]), r.lower()))
-    top = ", ".join(repo_cell(r, star_counts[r]) for r in repos[:TOP])
+    top = ", ".join(repo_cell(r, star_counts[r], repo_urls.get(r)) for r in repos[:TOP])
     rows = []
     for r in repos:
         merged = sorted(by_repo[r], key=lambda p: p["closedAt"], reverse=True)
         numbers = ", ".join(f"[#{pr['number']}]({pr['url']})" for pr in merged)  # one row per repository
-        rows.append(f"| {repo_cell(r, star_counts[r])} | {numbers} |")
+        rows.append(f"| {repo_cell(r, star_counts[r], repo_urls.get(r))} | {numbers} |")
     return "\n".join([
         f"**{len(prs)} merged pull requests** across **{len(repos)} repositories**. Most starred: {top}.",
         "",
