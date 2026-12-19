@@ -5,7 +5,7 @@
 
 Last 30 days: **1291 merged PRs**, **+294,699 / -16,420 LOC** (net **+278,279**), **6,346 files changed**.
 
-![Daily net LOC change and merged PR count over the past year](assets/contribution-activity.svg)
+![Daily net LOC change and merged PR count since 2026-10-12](assets/contribution-activity.svg)
 
 <details>
 <summary>Show all 701 repositories</summary>

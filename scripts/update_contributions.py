@@ -49,7 +49,8 @@ query($searchQuery: String!, $cursor: String) {
 """
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 TOP = 5  # repositories named in the summary line
-DAYS = 365
+API_WINDOW_DAYS = 365
+CHART_START = date(2026, 10, 12)  # profile repository creation date
 README = Path(__file__).resolve().parent.parent / "README.md"
 CHART = Path(__file__).resolve().parent.parent / "assets" / "contribution-activity.svg"
 
@@ -203,7 +204,7 @@ def _github_merged_prs() -> list[dict]:
     # When the entire history fits in the trailing year, avoid probing every
     # calendar year. This is common for an actively updated profile README.
     today = datetime.now(timezone.utc).date()
-    recent_start = today - timedelta(days=DAYS - 1)
+    recent_start = today - timedelta(days=API_WINDOW_DAYS - 1)
     recent_count, _ = _search_prs(
         f"{SEARCH_QUERY} merged:{recent_start.isoformat()}..{today.isoformat()}"
     )
@@ -259,9 +260,10 @@ def pr_link(pr: dict) -> str:
 
 def activity(prs: list[dict], today: date | None = None) -> list[dict]:
     today = today or datetime.now(timezone.utc).date()
-    start = today - timedelta(days=DAYS - 1)
+    days = max(1, (today - CHART_START).days + 1)
+    start = CHART_START
     rows = {start + timedelta(days=i): {"additions": 0, "deletions": 0, "prs": 0}
-            for i in range(DAYS)}
+            for i in range(days)}
     for pr in prs:
         try:
             day = merged_date(pr)
@@ -276,12 +278,13 @@ def activity(prs: list[dict], today: date | None = None) -> list[dict]:
 
 
 def render_chart(prs: list[dict], today: date | None = None) -> str:
-    """Render a dependency-free SVG of daily net LOC and merged PR volume."""
+    """Render a dependency-free SVG of daily net LOC and merged PR volume since the profile repo began."""
     rows = activity(prs, today)
+    days = len(rows)
     width, height = 960, 440
     left, right = 62, 20
     plot_w = width - left - right
-    step = plot_w / DAYS
+    step = plot_w / days
     net_values = [r["additions"] - r["deletions"] for r in rows]
     nonzero = sorted(abs(v) for v in net_values if v)
     # A single very large PR otherwise flattens the other 364 days. The bar
@@ -295,10 +298,10 @@ def render_chart(prs: list[dict], today: date | None = None) -> str:
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         '<title id="title">Daily merged contribution activity</title>',
-        '<desc id="desc">Daily net lines changed, with a 30-day average, and merged pull request count for the past year.</desc>',
+        f'<desc id="desc">Daily net lines changed, with a 30-day average, and merged pull request count since {CHART_START.isoformat()}.</desc>',
         '<rect width="100%" height="100%" fill="#0d1117" rx="14"/>',
         '<g font-family="system-ui, sans-serif" fill="#c9d1d9">',
-        '<text x="24" y="30" font-size="16" font-weight="600">Daily net LOC change · past 365 days · bars capped at 95th percentile</text>',
+        f'<text x="24" y="30" font-size="16" font-weight="600">Daily net LOC change · since {CHART_START.isoformat()} · bars capped at 95th percentile</text>',
         f'<text x="{left-6}" y="{top_y+12}" text-anchor="end" font-size="10">+{bound:,}</text>',
         f'<text x="{left-6}" y="{zero_y+14:.1f}" text-anchor="end" font-size="10">-{bound:,}</text>',
         f'<line x1="{left}" y1="{zero_y:.1f}" x2="{width-right}" y2="{zero_y:.1f}" stroke="#6e7681" stroke-width="1"/>',
@@ -314,7 +317,7 @@ def render_chart(prs: list[dict], today: date | None = None) -> str:
             parts.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="{max(1, step):.2f}" height="{bar_h:.2f}" fill="{color}"><title>{html.escape(label)}</title></rect>')
     # Rolling net average smooths day-to-day variance without hiding the daily values.
     points = []
-    for i in range(DAYS):
+    for i in range(days):
         lo = max(0, i - 29)
         avg = max(-bound, min(bound, sum(net_values[lo:i+1]) / (i - lo + 1)))
         points.append(f"{left + i * step + step / 2:.2f},{zero_y - avg * scale:.2f}")
@@ -383,7 +386,7 @@ def section(prs: list) -> str:
         "",
         f"Last 30 days: **{len(recent)} merged PRs**, **+{recent_adds:,} / -{recent_dels:,} LOC** (net **{recent_adds-recent_dels:+,}**), **{recent_files:,} files changed**.",
         "",
-        "![Daily net LOC change and merged PR count over the past year](assets/contribution-activity.svg)",
+        f"![Daily net LOC change and merged PR count since {CHART_START.isoformat()}](assets/contribution-activity.svg)",
         "",
         "<details>",
         f"<summary>Show all {len(repos)} repositories</summary>",
