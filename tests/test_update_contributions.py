@@ -30,6 +30,10 @@ def pull_request(repo, number, stars, closed_at):
         "title": f"Contribution {number}",
         "url": f"https://github.com/{repo}/pull/{number}",
         "closedAt": closed_at,
+        "mergedAt": closed_at,
+        "additions": number * 10,
+        "deletions": number * 2,
+        "changedFiles": number,
         "repository": {"nameWithOwner": repo, "stargazerCount": stars},
     }
 
@@ -123,7 +127,8 @@ class MergedPullRequestTests(unittest.TestCase):
         body = updater.section(prs)
 
         self.assertIn("**2 merged pull requests** across **1 repositories**", body)
-        self.assertIn("[#2](https://github.com/example/repo/pull/2), [#1](https://github.com/example/repo/pull/1)", body)
+        self.assertIn('[#2](https://github.com/example/repo/pull/2 "+20 / -4 LOC; net +16; 2 files; merged 2026-01-02")', body)
+        self.assertIn('[#1](https://github.com/example/repo/pull/1 "+10 / -2 LOC; net +8; 1 file; merged 2026-01-01")', body)
 
 
 if __name__ == "__main__":

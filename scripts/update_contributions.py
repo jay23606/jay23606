@@ -7,6 +7,7 @@ one separate API request per repository. Standard library only.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import re
@@ -33,6 +34,10 @@ query($searchQuery: String!, $cursor: String) {
         title
         url
         closedAt
+        mergedAt
+        additions
+        deletions
+        changedFiles
         repository {
           nameWithOwner
           stargazerCount
@@ -44,12 +49,19 @@ query($searchQuery: String!, $cursor: String) {
 """
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
 TOP = 5  # repositories named in the summary line
+DAYS = 365
 README = Path(__file__).resolve().parent.parent / "README.md"
+CHART = Path(__file__).resolve().parent.parent / "assets" / "contribution-activity.svg"
 
 
 def _is_rate_limit_error(message: str) -> bool:
     lowered = message.lower()
     return "rate limit" in lowered or "abuse detection" in lowered
+
+
+def _is_transient_error(message: str) -> bool:
+    lowered = message.lower()
+    return any(marker in lowered for marker in ("http 502", "http 503", "http 504", "bad gateway", "temporarily unavailable"))
 
 
 def _graphql_page(cmd: list[str]) -> dict:
@@ -73,9 +85,10 @@ def _graphql_page(cmd: list[str]) -> dict:
             return payload
 
         detail = (result.stderr or result.stdout).strip() or f"exit code {result.returncode}"
-        if _is_rate_limit_error(detail) and attempt < len(RETRY_DELAYS):
+        if (_is_rate_limit_error(detail) or _is_transient_error(detail)) and attempt < len(RETRY_DELAYS):
             delay = RETRY_DELAYS[attempt]
-            print(f"GitHub rate limit reached; retrying in {delay}s.", file=sys.stderr)
+            reason = "GitHub rate limit" if _is_rate_limit_error(detail) else "temporary GitHub error"
+            print(f"{reason}; retrying in {delay}s.", file=sys.stderr)
             time.sleep(delay)
             continue
         raise RuntimeError(f"GitHub GraphQL request failed: {detail}")
@@ -136,7 +149,7 @@ query($cursor: String) {
   currentUser {
     authoredMergeRequests(state: merged, first: 100, after: $cursor) {
       pageInfo { hasNextPage endCursor }
-      nodes { iid webUrl mergedAt project { fullPath visibility starCount } }
+      nodes { iid title webUrl mergedAt diffStatsSummary { additions deletions changes fileCount } project { fullPath visibility starCount } }
     }
   }
 }
@@ -160,8 +173,13 @@ def gitlab_merged() -> list[dict]:
                 continue  # private projects never appear in a public README
             rows.append({
                 "number": node["iid"],
+                "title": node.get("title", ""),
                 "url": node["webUrl"],
                 "closedAt": node["mergedAt"],
+                "mergedAt": node["mergedAt"],
+                "additions": (node.get("diffStatsSummary") or {}).get("additions"),
+                "deletions": (node.get("diffStatsSummary") or {}).get("deletions"),
+                "changedFiles": (node.get("diffStatsSummary") or {}).get("fileCount"),
                 "repository": {
                     "nameWithOwner": project["fullPath"],
                     "stargazerCount": project.get("starCount"),
@@ -182,9 +200,18 @@ def _github_merged_prs() -> list[dict]:
     count, prs = _search_prs(SEARCH_QUERY)
     if count <= MAX_SEARCH_RESULTS:
         return prs
-    # Search is capped at 1,000 results. Start with yearly windows to minimize
-    # additional count probes, recursively splitting only unusually dense years.
+    # When the entire history fits in the trailing year, avoid probing every
+    # calendar year. This is common for an actively updated profile README.
     today = datetime.now(timezone.utc).date()
+    recent_start = today - timedelta(days=DAYS - 1)
+    recent_count, _ = _search_prs(
+        f"{SEARCH_QUERY} merged:{recent_start.isoformat()}..{today.isoformat()}"
+    )
+    if recent_count == count:
+        return _fetch_date_range(recent_start, today)
+
+    # Search is capped at 1,000 results. Year windows partition older history,
+    # then dense windows split recursively until each one is complete.
     results = []
     for year in range(2008, today.year + 1):
         start = date(year, 1, 1)
@@ -209,6 +236,119 @@ def repo_cell(full: str, count, url: str = None) -> str:
     return f"[{full}]({url or 'https://github.com/' + full}){stars_text}{badge}"
 
 
+def merged_date(pr: dict) -> date:
+    value = pr.get("mergedAt") or pr.get("closedAt") or ""
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).date()
+
+
+def pr_link(pr: dict) -> str:
+    additions = pr.get("additions")
+    deletions = pr.get("deletions")
+    files = pr.get("changedFiles")
+    if additions is None or deletions is None:
+        detail = "LOC stats unavailable"
+    else:
+        net = additions - deletions
+        detail = f"+{additions:,} / -{deletions:,} LOC; net {net:+,}"
+        if files is not None:
+            detail += f"; {files} file{'s' if files != 1 else ''}"
+    detail += f"; merged {merged_date(pr).isoformat()}"
+    title = detail.replace('"', "&quot;").replace("\\", "\\\\")
+    return f"[#{pr['number']}]({pr['url']} \"{title}\")"
+
+
+def activity(prs: list[dict], today: date | None = None) -> list[dict]:
+    today = today or datetime.now(timezone.utc).date()
+    start = today - timedelta(days=DAYS - 1)
+    rows = {start + timedelta(days=i): {"additions": 0, "deletions": 0, "prs": 0}
+            for i in range(DAYS)}
+    for pr in prs:
+        try:
+            day = merged_date(pr)
+        except (TypeError, ValueError):
+            continue
+        if day not in rows:
+            continue
+        rows[day]["prs"] += 1
+        rows[day]["additions"] += pr.get("additions") or 0
+        rows[day]["deletions"] += pr.get("deletions") or 0
+    return [{"date": day, **values} for day, values in rows.items()]
+
+
+def render_chart(prs: list[dict], today: date | None = None) -> str:
+    """Render a dependency-free SVG of daily net LOC and merged PR volume."""
+    rows = activity(prs, today)
+    width, height = 960, 440
+    left, right = 62, 20
+    plot_w = width - left - right
+    step = plot_w / DAYS
+    net_values = [r["additions"] - r["deletions"] for r in rows]
+    nonzero = sorted(abs(v) for v in net_values if v)
+    # A single very large PR otherwise flattens the other 364 days. The bar
+    # height uses the 95th percentile; each bar's hover text keeps the real value.
+    bound = max(1, nonzero[int(0.95 * (len(nonzero) - 1))] if nonzero else 1)
+    top_y, top_h = 54, 220
+    zero_y = top_y + top_h / 2
+    scale = (top_h / 2 - 14) / bound
+    count_max = max(1, max((r["prs"] for r in rows), default=1))
+    lower_y, lower_h = 334, 72
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
+        '<title id="title">Daily merged contribution activity</title>',
+        '<desc id="desc">Daily net lines changed, with a 30-day average, and merged pull request count for the past year.</desc>',
+        '<rect width="100%" height="100%" fill="#0d1117" rx="14"/>',
+        '<g font-family="system-ui, sans-serif" fill="#c9d1d9">',
+        '<text x="24" y="30" font-size="16" font-weight="600">Daily net LOC change · past 365 days · bars capped at 95th percentile</text>',
+        f'<text x="{left-6}" y="{top_y+12}" text-anchor="end" font-size="10">+{bound:,}</text>',
+        f'<text x="{left-6}" y="{zero_y+14:.1f}" text-anchor="end" font-size="10">-{bound:,}</text>',
+        f'<line x1="{left}" y1="{zero_y:.1f}" x2="{width-right}" y2="{zero_y:.1f}" stroke="#6e7681" stroke-width="1"/>',
+    ]
+    for i, row in enumerate(rows):
+        net = row["additions"] - row["deletions"]
+        if net:
+            x = left + i * step
+            bar_h = max(1, min(abs(net), bound) * scale)
+            y = zero_y - bar_h if net > 0 else zero_y
+            color = "#3fb950" if net > 0 else "#f85149"
+            label = f'{row["date"]}: +{row["additions"]:,} / -{row["deletions"]:,} LOC; net {net:+,}'
+            parts.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="{max(1, step):.2f}" height="{bar_h:.2f}" fill="{color}"><title>{html.escape(label)}</title></rect>')
+    # Rolling net average smooths day-to-day variance without hiding the daily values.
+    points = []
+    for i in range(DAYS):
+        lo = max(0, i - 29)
+        avg = max(-bound, min(bound, sum(net_values[lo:i+1]) / (i - lo + 1)))
+        points.append(f"{left + i * step + step / 2:.2f},{zero_y - avg * scale:.2f}")
+    parts.append(f'<polyline points="{" ".join(points)}" fill="none" stroke="#58a6ff" stroke-width="2"/>')
+    parts.extend([
+        '<text x="24" y="309" font-size="16" font-weight="600">Merged pull requests per day</text>',
+        f'<line x1="{left}" y1="{lower_y+lower_h}" x2="{width-right}" y2="{lower_y+lower_h}" stroke="#6e7681"/>',
+    ])
+    for i, row in enumerate(rows):
+        if row["prs"]:
+            x = left + i * step
+            bar_h = row["prs"] / count_max * lower_h
+            label = f'{row["date"]}: {row["prs"]} merged PR(s)'
+            parts.append(f'<rect x="{x:.2f}" y="{lower_y+lower_h-bar_h:.2f}" width="{max(1, step):.2f}" height="{bar_h:.2f}" fill="#a371f7"><title>{html.escape(label)}</title></rect>')
+    parts.extend([
+        f'<text x="{left}" y="430" font-size="11">{rows[0]["date"].isoformat()}</text>',
+        f'<text x="{width-right}" y="430" text-anchor="end" font-size="11">{rows[-1]["date"].isoformat()}</text>',
+        '<rect x="690" y="12" width="10" height="10" fill="#3fb950"/><text x="704" y="21" font-size="11">positive net</text>',
+        '<rect x="790" y="12" width="10" height="10" fill="#f85149"/><text x="804" y="21" font-size="11">negative net</text>',
+        '<line x1="890" y1="17" x2="908" y2="17" stroke="#58a6ff" stroke-width="2"/><text x="912" y="21" font-size="11">30d avg</text>',
+        '</g></svg>',
+    ])
+    return "\n".join(parts) + "\n"
+
+
+def write_chart(prs: list[dict]) -> bool:
+    CHART.parent.mkdir(parents=True, exist_ok=True)
+    svg = render_chart(prs)
+    if CHART.exists() and CHART.read_text(encoding="utf-8") == svg:
+        return False
+    CHART.write_text(svg, encoding="utf-8")
+    return True
+
+
 def section(prs: list) -> str:
     """The contributions body, without the date line. It is compared with the README to decide whether to write."""
     if not prs:
@@ -228,13 +368,22 @@ def section(prs: list) -> str:
         return "No merged pull requests found yet."
     repos = sorted(by_repo, key=lambda r: (-(star_counts[r] or 0), -len(by_repo[r]), r.lower()))
     top = ", ".join(repo_cell(r, star_counts[r], repo_urls.get(r)) for r in repos[:TOP])
+    today = datetime.now(timezone.utc).date()
+    recent = [pr for pr in prs if 0 <= (today - merged_date(pr)).days < 30]
+    recent_adds = sum(pr.get("additions") or 0 for pr in recent)
+    recent_dels = sum(pr.get("deletions") or 0 for pr in recent)
+    recent_files = sum(pr.get("changedFiles") or 0 for pr in recent)
     rows = []
     for r in repos:
         merged = sorted(by_repo[r], key=lambda p: p["closedAt"], reverse=True)
-        numbers = ", ".join(f"[#{pr['number']}]({pr['url']})" for pr in merged)  # one row per repository
+        numbers = ", ".join(pr_link(pr) for pr in merged)  # title tooltip exposes per-PR change volume
         rows.append(f"| {repo_cell(r, star_counts[r], repo_urls.get(r))} | {numbers} |")
     return "\n".join([
         f"**{len(prs)} merged pull requests** across **{len(repos)} repositories**. Most starred: {top}.",
+        "",
+        f"Last 30 days: **{len(recent)} merged PRs**, **+{recent_adds:,} / -{recent_dels:,} LOC** (net **{recent_adds-recent_dels:+,}**), **{recent_files:,} files changed**.",
+        "",
+        "![Daily net LOC change and merged PR count over the past year](assets/contribution-activity.svg)",
         "",
         "<details>",
         f"<summary>Show all {len(repos)} repositories</summary>",
@@ -268,14 +417,16 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Refresh the merged contributions list in README.md.")
     ap.add_argument("--print", action="store_true", help="print the section and leave README.md alone")
     args = ap.parse_args()
-    body = section(merged_prs())
+    prs = merged_prs()
+    body = section(prs)
     if args.print:
         sys.stdout.reconfigure(encoding="utf-8")  # the star symbol is not in every console code page
         print(body)
         return
     text = README.read_text(encoding="utf-8")
+    chart_changed = write_chart(prs)
     if current_body(text) == body:
-        print("no change")  # no daily no-op commits: the history only shows real changes
+        print("updated contribution chart" if chart_changed else "no change")
         return
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     README.write_text(replace_section(text, body, stamp), encoding="utf-8")

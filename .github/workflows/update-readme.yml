@@ -26,13 +26,14 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_contributions.py
 
-      - name: Commit only when the list changed
+      - name: Commit only when the list or chart changed
         run: |
-          if git diff --quiet -- README.md; then
-            echo "No change to commit."
+          if git diff --quiet -- README.md assets/contribution-activity.svg; then
+            echo "No contribution changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update merged contributions"
+          git add README.md assets/contribution-activity.svg
+          git commit -m "Update merged contributions and activity chart"
           git push
