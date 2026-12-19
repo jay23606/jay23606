@@ -127,7 +127,7 @@ class MergedPullRequestTests(unittest.TestCase):
         body = updater.section(prs)
 
         self.assertIn("**2 merged pull requests** across **1 repositories**", body)
-        self.assertIn('[#2](https://github.com/example/repo/pull/2 "+20 / -4 LOC; net +16; 2 files; merged 2026-01-02")', body)
+        self.assertIn('[#2](https://github.com/example/repo/pull/2 "+20 / -4 LOC; net +16; 2 files; merged 2026-02-01")', body)
         self.assertIn('[#1](https://github.com/example/repo/pull/1 "+10 / -2 LOC; net +8; 1 file; merged 2026-01-01")', body)
 
 
