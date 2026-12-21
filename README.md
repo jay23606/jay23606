@@ -741,3 +741,6 @@ Last 30 days: **1366 merged PRs**, **+309,801 / -21,719 LOC** (net **+288,082**)
 
 _Updated 2026-12-21 (UTC) by a scheduled GitHub Action._
 <!-- contributions:end -->
+
+
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/jay23606)
