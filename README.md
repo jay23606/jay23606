@@ -744,3 +744,5 @@ _Updated 2026-12-21 (UTC) by a scheduled GitHub Action._
 
 
 [![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/jay23606)
+
+I contribute to open-source projects: fixes, features, docs and tests. If my work has helped you, a coffee helps me keep going. No pressure at all.
