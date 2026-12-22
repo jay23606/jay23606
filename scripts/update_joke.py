@@ -139,7 +139,7 @@ def main() -> None:
     HISTORY.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
     text = README.read_text(encoding="utf-8")
-    section = f"{START}\n### A little joke\n\n> {escape_markdown(joke)}\n\n_Source: {escape_markdown(source)}._\n{END}"
+    section = f"{START}\n> {escape_markdown(joke)}\n{END}"
     marker = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
     if marker.search(text):
         text = marker.sub(lambda _: section, text, count=1)

@@ -770,9 +770,5 @@ _Updated 2026-12-22 (UTC) by a scheduled GitHub Action._
 I contribute to open-source projects: fixes, features, docs and tests. If my work has helped you, a coffee helps me keep going. No pressure at all.
 
 <!-- joke:start -->
-### A little joke
-
 > Why are Assembly programmers always soaking wet?<br>They work below C\-level\.
-
-_Source: JokeAPI Programming \(programming\)._
 <!-- joke:end -->
