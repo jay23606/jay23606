@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 12 * * *"
   workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: Rebuild the contribution cache from all history
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: update-merged-contributions
@@ -24,16 +30,24 @@ jobs:
       - name: Refresh the merged contributions list
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/update_contributions.py
-
-      - name: Commit only when the list or chart changed
         run: |
-          if git diff --quiet -- README.md assets/contribution-activity.svg; then
-            echo "No contribution changes to commit."
+          if [ "${{ inputs.full_refresh }}" = "true" ]; then
+            python3 scripts/update_contributions.py --full
+          else
+            python3 scripts/update_contributions.py
+          fi
+
+      - name: Add a unique joke
+        run: python3 scripts/update_joke.py
+
+      - name: Commit only when generated files changed
+        run: |
+          if git diff --quiet -- README.md assets/contribution-activity.svg assets/contribution-prs.json assets/joke-hashes.json; then
+            echo "No generated changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/contribution-activity.svg
-          git commit -m "Update merged contributions and activity chart"
+          git add README.md assets/contribution-activity.svg assets/contribution-prs.json assets/joke-hashes.json
+          git commit -m "Refresh profile contributions and joke"
           git push

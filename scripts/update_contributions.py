@@ -53,6 +53,8 @@ API_WINDOW_DAYS = 365
 CHART_START = date(2026, 10, 12)  # profile repository creation date
 README = Path(__file__).resolve().parent.parent / "README.md"
 CHART = Path(__file__).resolve().parent.parent / "assets" / "contribution-activity.svg"
+PR_CACHE = Path(__file__).resolve().parent.parent / "assets" / "contribution-prs.json"
+INCREMENTAL_OVERLAP_DAYS = 7  # catch late indexing and recently updated PR metadata
 
 
 def _is_rate_limit_error(message: str) -> bool:
@@ -192,9 +194,56 @@ def gitlab_merged() -> list[dict]:
         cursor = block["pageInfo"]["endCursor"]
 
 
-def merged_prs() -> list[dict]:
-    """Fetch every merged PR in GraphQL batches, partitioning beyond 1,000 results, then add GitLab merge requests."""
-    return _github_merged_prs() + gitlab_merged()
+def _pr_key(pr: dict) -> tuple[str, str]:
+    return ((pr.get("repository") or {}).get("nameWithOwner", "").lower(), str(pr.get("number", "")))
+
+
+def _deduplicate(prs: list[dict]) -> list[dict]:
+    unique = {}
+    for pr in prs:
+        key = _pr_key(pr)
+        if key != ("", ""):
+            unique[key] = pr
+    return sorted(unique.values(), key=lambda pr: (merged_date(pr), _pr_key(pr)), reverse=True)
+
+
+def _read_pr_cache() -> list[dict] | None:
+    if not PR_CACHE.exists():
+        return None
+    try:
+        data = json.loads(PR_CACHE.read_text(encoding="utf-8"))
+        if not isinstance(data, list) or not all(isinstance(pr, dict) for pr in data):
+            raise ValueError("expected a JSON list of pull requests")
+        return data
+    except (OSError, json.JSONDecodeError, ValueError) as exc:
+        raise RuntimeError(f"Contribution cache is unreadable ({PR_CACHE}): {exc}") from exc
+
+
+def _write_pr_cache(prs: list[dict]) -> bool:
+    PR_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    content = json.dumps(_deduplicate(prs), ensure_ascii=False, indent=2) + "\n"
+    if PR_CACHE.exists() and PR_CACHE.read_text(encoding="utf-8") == content:
+        return False
+    PR_CACHE.write_text(content, encoding="utf-8")
+    return True
+
+
+def merged_prs(*, full_refresh: bool = False) -> list[dict]:
+    """Use the checked-in PR cache and fetch only the recent overlap on normal runs."""
+    cached = None if full_refresh else _read_pr_cache()
+    if not cached:
+        print("Building full contribution history." if full_refresh or cached == [] else
+              "No contribution cache yet; building full history.")
+        github = _github_merged_prs()
+        combined = github + gitlab_merged()
+    else:
+        latest = max(merged_date(pr) for pr in cached)
+        start = max(CHART_START, latest - timedelta(days=INCREMENTAL_OVERLAP_DAYS))
+        today = datetime.now(timezone.utc).date()
+        print(f"Refreshing contributions from {start.isoformat()} through {today.isoformat()}.")
+        recent = _fetch_date_range(start, today) if start <= today else []
+        combined = cached + recent + gitlab_merged()
+    return _deduplicate(combined)
 
 
 def _github_merged_prs() -> list[dict]:
@@ -419,17 +468,19 @@ def replace_section(text: str, body: str, stamp: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description="Refresh the merged contributions list in README.md.")
     ap.add_argument("--print", action="store_true", help="print the section and leave README.md alone")
+    ap.add_argument("--full", action="store_true", help="ignore the cache and rebuild all contribution history")
     args = ap.parse_args()
-    prs = merged_prs()
+    prs = merged_prs(full_refresh=args.full)
     body = section(prs)
     if args.print:
         sys.stdout.reconfigure(encoding="utf-8")  # the star symbol is not in every console code page
         print(body)
         return
     text = README.read_text(encoding="utf-8")
+    cache_changed = _write_pr_cache(prs)
     chart_changed = write_chart(prs)
     if current_body(text) == body:
-        print("updated contribution chart" if chart_changed else "no change")
+        print("updated contribution cache, chart, or both" if cache_changed or chart_changed else "no change")
         return
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     README.write_text(replace_section(text, body, stamp), encoding="utf-8")
