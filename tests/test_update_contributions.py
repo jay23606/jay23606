@@ -40,7 +40,8 @@ def pull_request(repo, number, stars, closed_at):
 
 class MergedPullRequestTests(unittest.TestCase):
     @patch("scripts.update_contributions.subprocess.run")
-    def test_fetches_prs_in_graphql_pages_with_star_counts_batched(self, run):
+    @patch("scripts.update_contributions._read_pr_cache", return_value=None)
+    def test_fetches_prs_in_graphql_pages_with_star_counts_batched(self, read_cache, run):
         first = pull_request("example/one", 1, 10, "2026-01-01T00:00:00Z")
         second = pull_request("example/two", 2, 200, "2026-02-01T00:00:00Z")
         run.side_effect = [
@@ -84,7 +85,8 @@ class MergedPullRequestTests(unittest.TestCase):
 
     @patch("scripts.update_contributions.time.sleep")
     @patch("scripts.update_contributions.subprocess.run")
-    def test_retries_secondary_rate_limit_and_includes_star_counts_in_section(self, run, sleep):
+    @patch("scripts.update_contributions._read_pr_cache", return_value=None)
+    def test_retries_secondary_rate_limit_and_includes_star_counts_in_section(self, read_cache, run, sleep):
         rate_limited = subprocess.CompletedProcess(
             args=[], returncode=1, stdout="",
             stderr="HTTP 403: You have exceeded a secondary rate limit.",
@@ -105,7 +107,8 @@ class MergedPullRequestTests(unittest.TestCase):
 
     @patch("scripts.update_contributions.time.sleep")
     @patch("scripts.update_contributions.subprocess.run")
-    def test_surfaces_rate_limit_after_bounded_retries(self, run, sleep):
+    @patch("scripts.update_contributions._read_pr_cache", return_value=None)
+    def test_surfaces_rate_limit_after_bounded_retries(self, read_cache, run, sleep):
         failure = subprocess.CompletedProcess(
             args=[], returncode=1, stdout="",
             stderr="HTTP 403: secondary rate limit.",
