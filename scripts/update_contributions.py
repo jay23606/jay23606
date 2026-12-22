@@ -199,12 +199,14 @@ def _pr_key(pr: dict) -> tuple[str, str]:
 
 
 def _deduplicate(prs: list[dict]) -> list[dict]:
+    # Preserve upstream order for callers and existing display assumptions; the
+    # README groups and sorts rows independently where chronological order matters.
     unique = {}
     for pr in prs:
         key = _pr_key(pr)
         if key != ("", ""):
             unique[key] = pr
-    return sorted(unique.values(), key=lambda pr: (merged_date(pr), _pr_key(pr)), reverse=True)
+    return list(unique.values())
 
 
 def _read_pr_cache() -> list[dict] | None:
