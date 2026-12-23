@@ -22256,7 +22256,7 @@
     "changedFiles": 5,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -22578,7 +22578,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -22704,7 +22704,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -22956,7 +22956,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -23082,7 +23082,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -23320,7 +23320,7 @@
     "changedFiles": 5,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -23446,7 +23446,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -23460,7 +23460,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "vshulcz/deja-vu",
-      "stargazerCount": 1978
+      "stargazerCount": 1979
     }
   },
   {
@@ -23684,7 +23684,7 @@
     "changedFiles": 3,
     "repository": {
       "nameWithOwner": "erkamyaman/sleepytoken",
-      "stargazerCount": 2590
+      "stargazerCount": 2591
     }
   },
   {
@@ -24090,7 +24090,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -24412,7 +24412,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "erkamyaman/sleepytoken",
-      "stargazerCount": 2590
+      "stargazerCount": 2591
     }
   },
   {
@@ -24426,7 +24426,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "erkamyaman/sleepytoken",
-      "stargazerCount": 2590
+      "stargazerCount": 2591
     }
   },
   {
@@ -24804,7 +24804,7 @@
     "changedFiles": 5,
     "repository": {
       "nameWithOwner": "brunnojob/patchscope",
-      "stargazerCount": 558
+      "stargazerCount": 560
     }
   },
   {
@@ -26344,7 +26344,7 @@
     "changedFiles": 4,
     "repository": {
       "nameWithOwner": "MrNeRF/LichtFeld-Studio",
-      "stargazerCount": 4220
+      "stargazerCount": 4221
     }
   },
   {
@@ -29886,7 +29886,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -29900,7 +29900,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "blixvip/MotionClone",
-      "stargazerCount": 765
+      "stargazerCount": 766
     }
   },
   {
@@ -30432,7 +30432,7 @@
     "changedFiles": 8,
     "repository": {
       "nameWithOwner": "bnhan2710/pixel-hq",
-      "stargazerCount": 120
+      "stargazerCount": 121
     }
   },
   {
@@ -31651,6 +31651,48 @@
     "repository": {
       "nameWithOwner": "flisk-sh/flisk-cli",
       "stargazerCount": 8
+    }
+  },
+  {
+    "number": 943,
+    "title": "fix(logs): list failing services in --unhealthy --json data.services",
+    "url": "https://github.com/flisk-sh/flisk-cli/pull/943",
+    "closedAt": "2026-12-23T19:23:56Z",
+    "mergedAt": "2026-12-23T19:23:56Z",
+    "additions": 38,
+    "deletions": 9,
+    "changedFiles": 5,
+    "repository": {
+      "nameWithOwner": "flisk-sh/flisk-cli",
+      "stargazerCount": 8
+    }
+  },
+  {
+    "number": 902,
+    "title": "Detect standalone flisk binaries by magic bytes instead of spawning file",
+    "url": "https://github.com/flisk-sh/flisk-cli/pull/902",
+    "closedAt": "2026-12-23T19:24:39Z",
+    "mergedAt": "2026-12-23T19:24:39Z",
+    "additions": 296,
+    "deletions": 64,
+    "changedFiles": 9,
+    "repository": {
+      "nameWithOwner": "flisk-sh/flisk-cli",
+      "stargazerCount": 8
+    }
+  },
+  {
+    "number": 7956,
+    "title": "Use the current color when highlighting linear PDF text",
+    "url": "https://github.com/xournalpp/xournalpp/pull/7956",
+    "closedAt": "2026-12-23T19:21:44Z",
+    "mergedAt": "2026-12-23T19:21:44Z",
+    "additions": 10,
+    "deletions": 0,
+    "changedFiles": 3,
+    "repository": {
+      "nameWithOwner": "xournalpp/xournalpp",
+      "stargazerCount": 15860
     }
   }
 ]
