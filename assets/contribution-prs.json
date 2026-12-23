@@ -21178,7 +21178,7 @@
     "changedFiles": 3,
     "repository": {
       "nameWithOwner": "beautifier/js-beautify",
-      "stargazerCount": 9019
+      "stargazerCount": 9018
     }
   },
   {
@@ -22452,7 +22452,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "EschatiaLabs/localdive",
-      "stargazerCount": 612
+      "stargazerCount": 619
     }
   },
   {
@@ -22634,7 +22634,7 @@
     "changedFiles": 3,
     "repository": {
       "nameWithOwner": "melgarafael/DeskcommCRM",
-      "stargazerCount": 5795
+      "stargazerCount": 5797
     }
   },
   {
@@ -22732,7 +22732,7 @@
     "changedFiles": 7,
     "repository": {
       "nameWithOwner": "EschatiaLabs/localdive",
-      "stargazerCount": 612
+      "stargazerCount": 619
     }
   },
   {
@@ -23040,7 +23040,7 @@
     "changedFiles": 9,
     "repository": {
       "nameWithOwner": "melgarafael/DeskcommCRM",
-      "stargazerCount": 5795
+      "stargazerCount": 5797
     }
   },
   {
@@ -23362,7 +23362,7 @@
     "changedFiles": 4,
     "repository": {
       "nameWithOwner": "PrefectHQ/fastmcp",
-      "stargazerCount": 29096
+      "stargazerCount": 29097
     }
   },
   {
@@ -23460,7 +23460,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "vshulcz/deja-vu",
-      "stargazerCount": 1977
+      "stargazerCount": 1978
     }
   },
   {
@@ -23474,7 +23474,7 @@
     "changedFiles": 4,
     "repository": {
       "nameWithOwner": "melgarafael/DeskcommCRM",
-      "stargazerCount": 5795
+      "stargazerCount": 5797
     }
   },
   {
@@ -23684,7 +23684,7 @@
     "changedFiles": 3,
     "repository": {
       "nameWithOwner": "erkamyaman/sleepytoken",
-      "stargazerCount": 2587
+      "stargazerCount": 2590
     }
   },
   {
@@ -23754,7 +23754,7 @@
     "changedFiles": 7,
     "repository": {
       "nameWithOwner": "erkamyaman/safe-anything",
-      "stargazerCount": 1344
+      "stargazerCount": 1346
     }
   },
   {
@@ -23866,7 +23866,7 @@
     "changedFiles": 4,
     "repository": {
       "nameWithOwner": "melgarafael/DeskcommCRM",
-      "stargazerCount": 5795
+      "stargazerCount": 5797
     }
   },
   {
@@ -24104,7 +24104,7 @@
     "changedFiles": 6,
     "repository": {
       "nameWithOwner": "melgarafael/DeskcommCRM",
-      "stargazerCount": 5795
+      "stargazerCount": 5797
     }
   },
   {
@@ -24412,7 +24412,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "erkamyaman/sleepytoken",
-      "stargazerCount": 2587
+      "stargazerCount": 2590
     }
   },
   {
@@ -24426,7 +24426,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "erkamyaman/sleepytoken",
-      "stargazerCount": 2587
+      "stargazerCount": 2590
     }
   },
   {
@@ -24986,7 +24986,7 @@
     "changedFiles": 8,
     "repository": {
       "nameWithOwner": "erkamyaman/safe-anything",
-      "stargazerCount": 1344
+      "stargazerCount": 1346
     }
   },
   {
@@ -27408,7 +27408,7 @@
     "changedFiles": 20,
     "repository": {
       "nameWithOwner": "opanel-mc/opanel",
-      "stargazerCount": 335
+      "stargazerCount": 336
     }
   },
   {
@@ -29760,7 +29760,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "detekt/detekt",
-      "stargazerCount": 7141
+      "stargazerCount": 7142
     }
   },
   {
@@ -30180,7 +30180,7 @@
     "changedFiles": 3,
     "repository": {
       "nameWithOwner": "melgarafael/DeskcommCRM",
-      "stargazerCount": 5795
+      "stargazerCount": 5797
     }
   },
   {
@@ -30362,7 +30362,7 @@
     "changedFiles": 8,
     "repository": {
       "nameWithOwner": "lfnovo/open-notebook",
-      "stargazerCount": 43145
+      "stargazerCount": 43146
     }
   },
   {
@@ -30404,7 +30404,7 @@
     "changedFiles": 5,
     "repository": {
       "nameWithOwner": "moeru-ai/airi",
-      "stargazerCount": 52556
+      "stargazerCount": 52555
     }
   },
   {
@@ -30782,7 +30782,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "Valen-Team/open-skydive",
-      "stargazerCount": 665
+      "stargazerCount": 667
     }
   },
   {
@@ -30950,7 +30950,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "beautifier/js-beautify",
-      "stargazerCount": 9019
+      "stargazerCount": 9018
     }
   },
   {
@@ -31564,6 +31564,90 @@
     "additions": 146,
     "deletions": 33,
     "changedFiles": 4,
+    "repository": {
+      "nameWithOwner": "flisk-sh/flisk-cli",
+      "stargazerCount": 8
+    }
+  },
+  {
+    "number": 523,
+    "title": "fix(trail): 方法回放评分忽略因果短语中的空格",
+    "url": "https://github.com/ydflow/Trail/pull/523",
+    "closedAt": "2026-12-23T19:00:42Z",
+    "mergedAt": "2026-12-23T19:00:42Z",
+    "additions": 23,
+    "deletions": 3,
+    "changedFiles": 3,
+    "repository": {
+      "nameWithOwner": "ydflow/Trail",
+      "stargazerCount": 191
+    }
+  },
+  {
+    "number": 252,
+    "title": "Apply read-aloud file and speed from Settings without a restart",
+    "url": "https://github.com/ozkanerbatuhan/whisperkey/pull/252",
+    "closedAt": "2026-12-23T18:46:36Z",
+    "mergedAt": "2026-12-23T18:46:35Z",
+    "additions": 36,
+    "deletions": 1,
+    "changedFiles": 5,
+    "repository": {
+      "nameWithOwner": "ozkanerbatuhan/whisperkey",
+      "stargazerCount": 6
+    }
+  },
+  {
+    "number": 259,
+    "title": "Add validateImageMetadata utility",
+    "url": "https://github.com/moizycodes/moizy-open-source-issues/pull/259",
+    "closedAt": "2026-12-23T18:59:43Z",
+    "mergedAt": "2026-12-23T18:59:43Z",
+    "additions": 370,
+    "deletions": 0,
+    "changedFiles": 2,
+    "repository": {
+      "nameWithOwner": "moizycodes/moizy-open-source-issues",
+      "stargazerCount": 10
+    }
+  },
+  {
+    "number": 2042,
+    "title": "Stop a companion with nothing to generate importing a hidden record",
+    "url": "https://github.com/higher-kinded-j/higher-kinded-j/pull/2042",
+    "closedAt": "2026-12-23T18:48:05Z",
+    "mergedAt": "2026-12-23T18:48:05Z",
+    "additions": 82,
+    "deletions": 8,
+    "changedFiles": 10,
+    "repository": {
+      "nameWithOwner": "higher-kinded-j/higher-kinded-j",
+      "stargazerCount": 95
+    }
+  },
+  {
+    "number": 906,
+    "title": "Reuse the preflight's Docker status in flisk up",
+    "url": "https://github.com/flisk-sh/flisk-cli/pull/906",
+    "closedAt": "2026-12-23T18:51:04Z",
+    "mergedAt": "2026-12-23T18:51:04Z",
+    "additions": 215,
+    "deletions": 11,
+    "changedFiles": 7,
+    "repository": {
+      "nameWithOwner": "flisk-sh/flisk-cli",
+      "stargazerCount": 8
+    }
+  },
+  {
+    "number": 905,
+    "title": "Cache findOnPath hits per PATH so repeated lookups stop rescanning PATH",
+    "url": "https://github.com/flisk-sh/flisk-cli/pull/905",
+    "closedAt": "2026-12-23T18:50:37Z",
+    "mergedAt": "2026-12-23T18:50:37Z",
+    "additions": 151,
+    "deletions": 5,
+    "changedFiles": 6,
     "repository": {
       "nameWithOwner": "flisk-sh/flisk-cli",
       "stargazerCount": 8
