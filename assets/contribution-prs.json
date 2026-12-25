@@ -30404,7 +30404,7 @@
     "changedFiles": 5,
     "repository": {
       "nameWithOwner": "moeru-ai/airi",
-      "stargazerCount": 52593
+      "stargazerCount": 52594
     }
   },
   {
@@ -30782,7 +30782,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "Valen-Team/open-skydive",
-      "stargazerCount": 734
+      "stargazerCount": 735
     }
   },
   {
@@ -32056,7 +32056,7 @@
     "changedFiles": 2,
     "repository": {
       "nameWithOwner": "stablyai/orca",
-      "stargazerCount": 213110
+      "stargazerCount": 213116
     }
   },
   {
@@ -33695,6 +33695,20 @@
     "repository": {
       "nameWithOwner": "kubernetes-sigs/kubebuilder",
       "stargazerCount": 9400
+    }
+  },
+  {
+    "number": 8476,
+    "title": "fix(brush): keep the selected range when chart data updates",
+    "url": "https://github.com/recharts/recharts/pull/8476",
+    "closedAt": "2026-12-25T18:43:31Z",
+    "mergedAt": "2026-12-25T18:43:31Z",
+    "additions": 145,
+    "deletions": 16,
+    "changedFiles": 8,
+    "repository": {
+      "nameWithOwner": "recharts/recharts",
+      "stargazerCount": 27969
     }
   }
 ]
