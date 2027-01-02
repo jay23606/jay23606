@@ -7,175 +7,177 @@
 <text x="56" y="66" text-anchor="end" font-size="10">+15,468</text>
 <text x="56" y="178.0" text-anchor="end" font-size="10">-15,468</text>
 <line x1="62" y1="164.0" x2="940" y2="164.0" stroke="#6e7681" stroke-width="1"/>
-<rect x="62.00" y="161.53" width="10.71" height="2.47" fill="#3fb950"><title>2026-10-12: +651 / -253 LOC; net +398</title></rect>
-<rect x="72.71" y="158.17" width="10.71" height="5.83" fill="#3fb950"><title>2026-10-13: +1,005 / -65 LOC; net +940</title></rect>
-<rect x="83.41" y="156.09" width="10.71" height="7.91" fill="#3fb950"><title>2026-10-14: +1,398 / -123 LOC; net +1,275</title></rect>
-<rect x="94.12" y="159.70" width="10.71" height="4.30" fill="#3fb950"><title>2026-10-15: +725 / -32 LOC; net +693</title></rect>
-<rect x="104.83" y="161.67" width="10.71" height="2.33" fill="#3fb950"><title>2026-10-16: +598 / -223 LOC; net +375</title></rect>
-<rect x="115.54" y="162.11" width="10.71" height="1.89" fill="#3fb950"><title>2026-10-17: +331 / -26 LOC; net +305</title></rect>
-<rect x="126.24" y="161.78" width="10.71" height="2.22" fill="#3fb950"><title>2026-10-18: +378 / -21 LOC; net +357</title></rect>
-<rect x="136.95" y="161.67" width="10.71" height="2.33" fill="#3fb950"><title>2026-10-19: +505 / -129 LOC; net +376</title></rect>
-<rect x="147.66" y="158.49" width="10.71" height="5.51" fill="#3fb950"><title>2026-10-20: +1,071 / -183 LOC; net +888</title></rect>
-<rect x="158.37" y="152.73" width="10.71" height="11.27" fill="#3fb950"><title>2026-10-21: +1,917 / -101 LOC; net +1,816</title></rect>
-<rect x="169.07" y="160.07" width="10.71" height="3.93" fill="#3fb950"><title>2026-10-22: +712 / -79 LOC; net +633</title></rect>
-<rect x="179.78" y="158.51" width="10.71" height="5.49" fill="#3fb950"><title>2026-10-23: +1,073 / -189 LOC; net +884</title></rect>
-<rect x="190.49" y="160.12" width="10.71" height="3.88" fill="#3fb950"><title>2026-10-24: +641 / -16 LOC; net +625</title></rect>
-<rect x="201.20" y="162.27" width="10.71" height="1.73" fill="#3fb950"><title>2026-10-25: +358 / -80 LOC; net +278</title></rect>
-<rect x="211.90" y="159.17" width="10.71" height="4.83" fill="#3fb950"><title>2026-10-26: +979 / -201 LOC; net +778</title></rect>
-<rect x="222.61" y="158.45" width="10.71" height="5.55" fill="#3fb950"><title>2026-10-27: +977 / -83 LOC; net +894</title></rect>
-<rect x="233.32" y="161.83" width="10.71" height="2.17" fill="#3fb950"><title>2026-10-28: +372 / -22 LOC; net +350</title></rect>
-<rect x="244.02" y="161.66" width="10.71" height="2.34" fill="#3fb950"><title>2026-10-29: +426 / -49 LOC; net +377</title></rect>
-<rect x="254.73" y="159.81" width="10.71" height="4.19" fill="#3fb950"><title>2026-10-30: +754 / -79 LOC; net +675</title></rect>
-<rect x="265.44" y="158.16" width="10.71" height="5.84" fill="#3fb950"><title>2026-10-31: +1,015 / -74 LOC; net +941</title></rect>
-<rect x="276.15" y="156.99" width="10.71" height="7.01" fill="#3fb950"><title>2026-11-01: +1,215 / -85 LOC; net +1,130</title></rect>
-<rect x="286.85" y="158.97" width="10.71" height="5.03" fill="#3fb950"><title>2026-11-02: +854 / -44 LOC; net +810</title></rect>
-<rect x="297.56" y="73.90" width="10.71" height="90.10" fill="#3fb950"><title>2026-11-03: +15,981 / -1,463 LOC; net +14,518</title></rect>
-<rect x="308.27" y="156.17" width="10.71" height="7.83" fill="#3fb950"><title>2026-11-04: +1,356 / -95 LOC; net +1,261</title></rect>
-<rect x="318.98" y="156.07" width="10.71" height="7.93" fill="#3fb950"><title>2026-11-05: +1,325 / -48 LOC; net +1,277</title></rect>
-<rect x="329.68" y="149.33" width="10.71" height="14.67" fill="#3fb950"><title>2026-11-06: +2,580 / -216 LOC; net +2,364</title></rect>
-<rect x="340.39" y="149.64" width="10.71" height="14.36" fill="#3fb950"><title>2026-11-07: +2,471 / -158 LOC; net +2,313</title></rect>
-<rect x="351.10" y="149.13" width="10.71" height="14.87" fill="#3fb950"><title>2026-11-08: +2,633 / -237 LOC; net +2,396</title></rect>
-<rect x="361.80" y="149.45" width="10.71" height="14.55" fill="#3fb950"><title>2026-11-09: +2,955 / -611 LOC; net +2,344</title></rect>
-<rect x="372.51" y="154.52" width="10.71" height="9.48" fill="#3fb950"><title>2026-11-10: +1,704 / -177 LOC; net +1,527</title></rect>
-<rect x="383.22" y="150.53" width="10.71" height="13.47" fill="#3fb950"><title>2026-11-11: +2,249 / -79 LOC; net +2,170</title></rect>
-<rect x="393.93" y="158.06" width="10.71" height="5.94" fill="#3fb950"><title>2026-11-12: +1,117 / -160 LOC; net +957</title></rect>
-<rect x="404.63" y="152.75" width="10.71" height="11.25" fill="#3fb950"><title>2026-11-13: +2,009 / -196 LOC; net +1,813</title></rect>
-<rect x="415.34" y="148.37" width="10.71" height="15.63" fill="#3fb950"><title>2026-11-14: +2,664 / -145 LOC; net +2,519</title></rect>
-<rect x="426.05" y="147.70" width="10.71" height="16.30" fill="#3fb950"><title>2026-11-15: +2,777 / -150 LOC; net +2,627</title></rect>
-<rect x="436.76" y="154.11" width="10.71" height="9.89" fill="#3fb950"><title>2026-11-16: +1,740 / -146 LOC; net +1,594</title></rect>
-<rect x="447.46" y="129.52" width="10.71" height="34.48" fill="#3fb950"><title>2026-11-17: +6,100 / -545 LOC; net +5,555</title></rect>
-<rect x="458.17" y="157.19" width="10.71" height="6.81" fill="#3fb950"><title>2026-11-18: +1,247 / -150 LOC; net +1,097</title></rect>
-<rect x="468.88" y="157.60" width="10.71" height="6.40" fill="#3fb950"><title>2026-11-19: +1,097 / -65 LOC; net +1,032</title></rect>
-<rect x="479.59" y="158.22" width="10.71" height="5.78" fill="#3fb950"><title>2026-11-20: +1,029 / -97 LOC; net +932</title></rect>
-<rect x="490.29" y="159.80" width="10.71" height="4.20" fill="#3fb950"><title>2026-11-21: +739 / -63 LOC; net +676</title></rect>
-<rect x="501.00" y="150.51" width="10.71" height="13.49" fill="#3fb950"><title>2026-11-22: +2,264 / -91 LOC; net +2,173</title></rect>
-<rect x="511.71" y="152.28" width="10.71" height="11.72" fill="#3fb950"><title>2026-11-23: +2,028 / -139 LOC; net +1,889</title></rect>
-<rect x="522.41" y="151.49" width="10.71" height="12.51" fill="#3fb950"><title>2026-11-24: +2,292 / -277 LOC; net +2,015</title></rect>
-<rect x="533.12" y="157.17" width="10.71" height="6.83" fill="#3fb950"><title>2026-11-25: +1,162 / -61 LOC; net +1,101</title></rect>
-<rect x="543.83" y="153.44" width="10.71" height="10.56" fill="#3fb950"><title>2026-11-26: +1,938 / -236 LOC; net +1,702</title></rect>
-<rect x="554.54" y="147.43" width="10.71" height="16.57" fill="#3fb950"><title>2026-11-27: +3,011 / -341 LOC; net +2,670</title></rect>
-<rect x="565.24" y="139.39" width="10.71" height="24.61" fill="#3fb950"><title>2026-11-28: +4,194 / -228 LOC; net +3,966</title></rect>
-<rect x="575.95" y="138.96" width="10.71" height="25.04" fill="#3fb950"><title>2026-11-29: +4,369 / -335 LOC; net +4,034</title></rect>
-<rect x="586.66" y="147.47" width="10.71" height="16.53" fill="#3fb950"><title>2026-11-30: +2,823 / -159 LOC; net +2,664</title></rect>
-<rect x="597.37" y="144.80" width="10.71" height="19.20" fill="#3fb950"><title>2026-12-01: +3,745 / -652 LOC; net +3,093</title></rect>
-<rect x="608.07" y="156.52" width="10.71" height="7.48" fill="#3fb950"><title>2026-12-02: +1,354 / -149 LOC; net +1,205</title></rect>
-<rect x="618.78" y="152.13" width="10.71" height="11.87" fill="#3fb950"><title>2026-12-03: +2,029 / -117 LOC; net +1,912</title></rect>
-<rect x="629.49" y="155.27" width="10.71" height="8.73" fill="#3fb950"><title>2026-12-04: +1,583 / -177 LOC; net +1,406</title></rect>
-<rect x="640.20" y="154.76" width="10.71" height="9.24" fill="#3fb950"><title>2026-12-05: +1,652 / -164 LOC; net +1,488</title></rect>
-<rect x="650.90" y="124.88" width="10.71" height="39.12" fill="#3fb950"><title>2026-12-06: +6,872 / -569 LOC; net +6,303</title></rect>
-<rect x="661.61" y="122.53" width="10.71" height="41.47" fill="#3fb950"><title>2026-12-07: +7,337 / -655 LOC; net +6,682</title></rect>
-<rect x="672.32" y="101.75" width="10.71" height="62.25" fill="#3fb950"><title>2026-12-08: +10,742 / -712 LOC; net +10,030</title></rect>
-<rect x="683.02" y="133.79" width="10.71" height="30.21" fill="#3fb950"><title>2026-12-09: +5,299 / -432 LOC; net +4,867</title></rect>
-<rect x="693.73" y="135.51" width="10.71" height="28.49" fill="#3fb950"><title>2026-12-10: +4,973 / -382 LOC; net +4,591</title></rect>
-<rect x="704.44" y="138.36" width="10.71" height="25.64" fill="#3fb950"><title>2026-12-11: +4,407 / -275 LOC; net +4,132</title></rect>
-<rect x="715.15" y="122.18" width="10.71" height="41.82" fill="#3fb950"><title>2026-12-12: +7,466 / -727 LOC; net +6,739</title></rect>
-<rect x="725.85" y="117.38" width="10.71" height="46.62" fill="#3fb950"><title>2026-12-13: +8,659 / -1,148 LOC; net +7,511</title></rect>
-<rect x="736.56" y="135.25" width="10.71" height="28.75" fill="#3fb950"><title>2026-12-14: +5,099 / -467 LOC; net +4,632</title></rect>
-<rect x="747.27" y="68.00" width="10.71" height="96.00" fill="#3fb950"><title>2026-12-15: +19,419 / -3,565 LOC; net +15,854</title></rect>
-<rect x="757.98" y="121.34" width="10.71" height="42.66" fill="#3fb950"><title>2026-12-16: +7,456 / -583 LOC; net +6,873</title></rect>
-<rect x="768.68" y="68.00" width="10.71" height="96.00" fill="#3fb950"><title>2026-12-17: +164,450 / -2,784 LOC; net +161,666</title></rect>
-<rect x="779.39" y="137.23" width="10.71" height="26.77" fill="#3fb950"><title>2026-12-18: +4,701 / -387 LOC; net +4,314</title></rect>
-<rect x="790.10" y="149.80" width="10.71" height="14.20" fill="#3fb950"><title>2026-12-19: +2,865 / -577 LOC; net +2,288</title></rect>
-<rect x="800.80" y="134.06" width="10.71" height="29.94" fill="#3fb950"><title>2026-12-20: +9,426 / -4,602 LOC; net +4,824</title></rect>
-<rect x="811.51" y="110.84" width="10.71" height="53.16" fill="#3fb950"><title>2026-12-21: +9,527 / -962 LOC; net +8,565</title></rect>
-<rect x="822.22" y="68.00" width="10.71" height="96.00" fill="#3fb950"><title>2026-12-22: +20,263 / -2,982 LOC; net +17,281</title></rect>
-<rect x="832.93" y="68.00" width="10.71" height="96.00" fill="#3fb950"><title>2026-12-23: +17,827 / -2,359 LOC; net +15,468</title></rect>
-<rect x="843.63" y="126.48" width="10.71" height="37.52" fill="#3fb950"><title>2026-12-24: +7,026 / -980 LOC; net +6,046</title></rect>
-<rect x="854.34" y="128.98" width="10.71" height="35.02" fill="#3fb950"><title>2026-12-25: +6,334 / -691 LOC; net +5,643</title></rect>
-<rect x="865.05" y="122.60" width="10.71" height="41.40" fill="#3fb950"><title>2026-12-26: +7,568 / -897 LOC; net +6,671</title></rect>
-<rect x="875.76" y="113.42" width="10.71" height="50.58" fill="#3fb950"><title>2026-12-27: +16,358 / -8,208 LOC; net +8,150</title></rect>
-<rect x="886.46" y="127.00" width="10.71" height="37.00" fill="#3fb950"><title>2026-12-28: +6,470 / -509 LOC; net +5,961</title></rect>
-<rect x="897.17" y="68.00" width="10.71" height="96.00" fill="#3fb950"><title>2026-12-29: +22,220 / -2,471 LOC; net +19,749</title></rect>
-<rect x="907.88" y="140.07" width="10.71" height="23.93" fill="#3fb950"><title>2026-12-30: +6,837 / -2,981 LOC; net +3,856</title></rect>
-<rect x="918.59" y="68.00" width="10.71" height="96.00" fill="#3fb950"><title>2026-12-31: +52,129 / -30,267 LOC; net +21,862</title></rect>
-<rect x="929.29" y="141.91" width="10.71" height="22.09" fill="#3fb950"><title>2027-01-01: +3,832 / -272 LOC; net +3,560</title></rect>
-<polyline points="67.35,161.53 78.06,159.85 88.77,158.59 99.48,158.87 110.18,159.43 120.89,159.88 131.60,160.15 142.30,160.34 153.01,160.13 163.72,159.39 174.43,159.45 185.13,159.38 195.84,159.43 206.55,159.64 217.26,159.61 227.96,159.53 238.67,159.67 249.38,159.78 260.09,159.78 270.79,159.70 281.50,159.57 292.21,159.54 302.91,155.82 313.62,155.83 324.33,155.84 335.04,155.59 345.74,155.37 356.45,155.15 367.16,154.95 377.87,154.94 388.57,154.57 399.28,154.57 409.99,154.46 420.70,154.08 431.40,153.61 442.11,153.35 452.82,152.27 463.52,152.12 474.23,152.09 484.94,152.28 495.65,152.27 506.35,152.00 517.06,151.74 527.77,151.38 538.48,151.31 549.18,151.15 559.89,150.67 570.60,149.92 581.30,149.23 592.01,148.87 602.72,148.47 613.43,148.38 624.13,150.99 634.84,150.96 645.55,150.92 656.26,150.10 666.96,149.20 677.67,147.62 688.38,147.10 699.09,146.46 709.79,146.06 720.50,144.86 731.21,143.68 741.91,143.25 752.62,140.51 763.33,139.42 774.04,107.12 784.74,106.46 795.45,106.20 806.16,105.39 816.87,103.76 827.57,100.63 838.28,97.82 848.99,96.99 859.70,96.05 870.40,95.02 881.11,93.89 891.82,93.48 902.52,90.23 913.23,89.98 923.94,86.10 934.65,85.61" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<rect x="62.00" y="161.53" width="10.58" height="2.47" fill="#3fb950"><title>2026-10-12: +651 / -253 LOC; net +398</title></rect>
+<rect x="72.58" y="158.17" width="10.58" height="5.83" fill="#3fb950"><title>2026-10-13: +1,005 / -65 LOC; net +940</title></rect>
+<rect x="83.16" y="156.09" width="10.58" height="7.91" fill="#3fb950"><title>2026-10-14: +1,398 / -123 LOC; net +1,275</title></rect>
+<rect x="93.73" y="159.70" width="10.58" height="4.30" fill="#3fb950"><title>2026-10-15: +725 / -32 LOC; net +693</title></rect>
+<rect x="104.31" y="161.67" width="10.58" height="2.33" fill="#3fb950"><title>2026-10-16: +598 / -223 LOC; net +375</title></rect>
+<rect x="114.89" y="162.11" width="10.58" height="1.89" fill="#3fb950"><title>2026-10-17: +331 / -26 LOC; net +305</title></rect>
+<rect x="125.47" y="161.78" width="10.58" height="2.22" fill="#3fb950"><title>2026-10-18: +378 / -21 LOC; net +357</title></rect>
+<rect x="136.05" y="161.67" width="10.58" height="2.33" fill="#3fb950"><title>2026-10-19: +505 / -129 LOC; net +376</title></rect>
+<rect x="146.63" y="158.49" width="10.58" height="5.51" fill="#3fb950"><title>2026-10-20: +1,071 / -183 LOC; net +888</title></rect>
+<rect x="157.20" y="152.73" width="10.58" height="11.27" fill="#3fb950"><title>2026-10-21: +1,917 / -101 LOC; net +1,816</title></rect>
+<rect x="167.78" y="160.07" width="10.58" height="3.93" fill="#3fb950"><title>2026-10-22: +712 / -79 LOC; net +633</title></rect>
+<rect x="178.36" y="158.51" width="10.58" height="5.49" fill="#3fb950"><title>2026-10-23: +1,073 / -189 LOC; net +884</title></rect>
+<rect x="188.94" y="160.12" width="10.58" height="3.88" fill="#3fb950"><title>2026-10-24: +641 / -16 LOC; net +625</title></rect>
+<rect x="199.52" y="162.27" width="10.58" height="1.73" fill="#3fb950"><title>2026-10-25: +358 / -80 LOC; net +278</title></rect>
+<rect x="210.10" y="159.17" width="10.58" height="4.83" fill="#3fb950"><title>2026-10-26: +979 / -201 LOC; net +778</title></rect>
+<rect x="220.67" y="158.45" width="10.58" height="5.55" fill="#3fb950"><title>2026-10-27: +977 / -83 LOC; net +894</title></rect>
+<rect x="231.25" y="161.83" width="10.58" height="2.17" fill="#3fb950"><title>2026-10-28: +372 / -22 LOC; net +350</title></rect>
+<rect x="241.83" y="161.66" width="10.58" height="2.34" fill="#3fb950"><title>2026-10-29: +426 / -49 LOC; net +377</title></rect>
+<rect x="252.41" y="159.81" width="10.58" height="4.19" fill="#3fb950"><title>2026-10-30: +754 / -79 LOC; net +675</title></rect>
+<rect x="262.99" y="158.16" width="10.58" height="5.84" fill="#3fb950"><title>2026-10-31: +1,015 / -74 LOC; net +941</title></rect>
+<rect x="273.57" y="156.99" width="10.58" height="7.01" fill="#3fb950"><title>2026-11-01: +1,215 / -85 LOC; net +1,130</title></rect>
+<rect x="284.14" y="158.97" width="10.58" height="5.03" fill="#3fb950"><title>2026-11-02: +854 / -44 LOC; net +810</title></rect>
+<rect x="294.72" y="73.90" width="10.58" height="90.10" fill="#3fb950"><title>2026-11-03: +15,981 / -1,463 LOC; net +14,518</title></rect>
+<rect x="305.30" y="156.17" width="10.58" height="7.83" fill="#3fb950"><title>2026-11-04: +1,356 / -95 LOC; net +1,261</title></rect>
+<rect x="315.88" y="156.07" width="10.58" height="7.93" fill="#3fb950"><title>2026-11-05: +1,325 / -48 LOC; net +1,277</title></rect>
+<rect x="326.46" y="149.33" width="10.58" height="14.67" fill="#3fb950"><title>2026-11-06: +2,580 / -216 LOC; net +2,364</title></rect>
+<rect x="337.04" y="149.64" width="10.58" height="14.36" fill="#3fb950"><title>2026-11-07: +2,471 / -158 LOC; net +2,313</title></rect>
+<rect x="347.61" y="149.13" width="10.58" height="14.87" fill="#3fb950"><title>2026-11-08: +2,633 / -237 LOC; net +2,396</title></rect>
+<rect x="358.19" y="149.45" width="10.58" height="14.55" fill="#3fb950"><title>2026-11-09: +2,955 / -611 LOC; net +2,344</title></rect>
+<rect x="368.77" y="154.52" width="10.58" height="9.48" fill="#3fb950"><title>2026-11-10: +1,704 / -177 LOC; net +1,527</title></rect>
+<rect x="379.35" y="150.53" width="10.58" height="13.47" fill="#3fb950"><title>2026-11-11: +2,249 / -79 LOC; net +2,170</title></rect>
+<rect x="389.93" y="158.06" width="10.58" height="5.94" fill="#3fb950"><title>2026-11-12: +1,117 / -160 LOC; net +957</title></rect>
+<rect x="400.51" y="152.75" width="10.58" height="11.25" fill="#3fb950"><title>2026-11-13: +2,009 / -196 LOC; net +1,813</title></rect>
+<rect x="411.08" y="148.37" width="10.58" height="15.63" fill="#3fb950"><title>2026-11-14: +2,664 / -145 LOC; net +2,519</title></rect>
+<rect x="421.66" y="147.70" width="10.58" height="16.30" fill="#3fb950"><title>2026-11-15: +2,777 / -150 LOC; net +2,627</title></rect>
+<rect x="432.24" y="154.11" width="10.58" height="9.89" fill="#3fb950"><title>2026-11-16: +1,740 / -146 LOC; net +1,594</title></rect>
+<rect x="442.82" y="129.52" width="10.58" height="34.48" fill="#3fb950"><title>2026-11-17: +6,100 / -545 LOC; net +5,555</title></rect>
+<rect x="453.40" y="157.19" width="10.58" height="6.81" fill="#3fb950"><title>2026-11-18: +1,247 / -150 LOC; net +1,097</title></rect>
+<rect x="463.98" y="157.60" width="10.58" height="6.40" fill="#3fb950"><title>2026-11-19: +1,097 / -65 LOC; net +1,032</title></rect>
+<rect x="474.55" y="158.22" width="10.58" height="5.78" fill="#3fb950"><title>2026-11-20: +1,029 / -97 LOC; net +932</title></rect>
+<rect x="485.13" y="159.80" width="10.58" height="4.20" fill="#3fb950"><title>2026-11-21: +739 / -63 LOC; net +676</title></rect>
+<rect x="495.71" y="150.51" width="10.58" height="13.49" fill="#3fb950"><title>2026-11-22: +2,264 / -91 LOC; net +2,173</title></rect>
+<rect x="506.29" y="152.28" width="10.58" height="11.72" fill="#3fb950"><title>2026-11-23: +2,028 / -139 LOC; net +1,889</title></rect>
+<rect x="516.87" y="151.49" width="10.58" height="12.51" fill="#3fb950"><title>2026-11-24: +2,292 / -277 LOC; net +2,015</title></rect>
+<rect x="527.45" y="157.17" width="10.58" height="6.83" fill="#3fb950"><title>2026-11-25: +1,162 / -61 LOC; net +1,101</title></rect>
+<rect x="538.02" y="153.44" width="10.58" height="10.56" fill="#3fb950"><title>2026-11-26: +1,938 / -236 LOC; net +1,702</title></rect>
+<rect x="548.60" y="147.43" width="10.58" height="16.57" fill="#3fb950"><title>2026-11-27: +3,011 / -341 LOC; net +2,670</title></rect>
+<rect x="559.18" y="139.39" width="10.58" height="24.61" fill="#3fb950"><title>2026-11-28: +4,194 / -228 LOC; net +3,966</title></rect>
+<rect x="569.76" y="138.96" width="10.58" height="25.04" fill="#3fb950"><title>2026-11-29: +4,369 / -335 LOC; net +4,034</title></rect>
+<rect x="580.34" y="147.47" width="10.58" height="16.53" fill="#3fb950"><title>2026-11-30: +2,823 / -159 LOC; net +2,664</title></rect>
+<rect x="590.92" y="144.80" width="10.58" height="19.20" fill="#3fb950"><title>2026-12-01: +3,745 / -652 LOC; net +3,093</title></rect>
+<rect x="601.49" y="156.52" width="10.58" height="7.48" fill="#3fb950"><title>2026-12-02: +1,354 / -149 LOC; net +1,205</title></rect>
+<rect x="612.07" y="152.13" width="10.58" height="11.87" fill="#3fb950"><title>2026-12-03: +2,029 / -117 LOC; net +1,912</title></rect>
+<rect x="622.65" y="155.27" width="10.58" height="8.73" fill="#3fb950"><title>2026-12-04: +1,583 / -177 LOC; net +1,406</title></rect>
+<rect x="633.23" y="154.76" width="10.58" height="9.24" fill="#3fb950"><title>2026-12-05: +1,652 / -164 LOC; net +1,488</title></rect>
+<rect x="643.81" y="124.88" width="10.58" height="39.12" fill="#3fb950"><title>2026-12-06: +6,872 / -569 LOC; net +6,303</title></rect>
+<rect x="654.39" y="122.53" width="10.58" height="41.47" fill="#3fb950"><title>2026-12-07: +7,337 / -655 LOC; net +6,682</title></rect>
+<rect x="664.96" y="101.75" width="10.58" height="62.25" fill="#3fb950"><title>2026-12-08: +10,742 / -712 LOC; net +10,030</title></rect>
+<rect x="675.54" y="133.79" width="10.58" height="30.21" fill="#3fb950"><title>2026-12-09: +5,299 / -432 LOC; net +4,867</title></rect>
+<rect x="686.12" y="135.51" width="10.58" height="28.49" fill="#3fb950"><title>2026-12-10: +4,973 / -382 LOC; net +4,591</title></rect>
+<rect x="696.70" y="138.36" width="10.58" height="25.64" fill="#3fb950"><title>2026-12-11: +4,407 / -275 LOC; net +4,132</title></rect>
+<rect x="707.28" y="122.18" width="10.58" height="41.82" fill="#3fb950"><title>2026-12-12: +7,466 / -727 LOC; net +6,739</title></rect>
+<rect x="717.86" y="117.38" width="10.58" height="46.62" fill="#3fb950"><title>2026-12-13: +8,659 / -1,148 LOC; net +7,511</title></rect>
+<rect x="728.43" y="135.25" width="10.58" height="28.75" fill="#3fb950"><title>2026-12-14: +5,099 / -467 LOC; net +4,632</title></rect>
+<rect x="739.01" y="68.00" width="10.58" height="96.00" fill="#3fb950"><title>2026-12-15: +19,419 / -3,565 LOC; net +15,854</title></rect>
+<rect x="749.59" y="121.34" width="10.58" height="42.66" fill="#3fb950"><title>2026-12-16: +7,456 / -583 LOC; net +6,873</title></rect>
+<rect x="760.17" y="68.00" width="10.58" height="96.00" fill="#3fb950"><title>2026-12-17: +164,450 / -2,784 LOC; net +161,666</title></rect>
+<rect x="770.75" y="137.23" width="10.58" height="26.77" fill="#3fb950"><title>2026-12-18: +4,701 / -387 LOC; net +4,314</title></rect>
+<rect x="781.33" y="149.80" width="10.58" height="14.20" fill="#3fb950"><title>2026-12-19: +2,865 / -577 LOC; net +2,288</title></rect>
+<rect x="791.90" y="134.06" width="10.58" height="29.94" fill="#3fb950"><title>2026-12-20: +9,426 / -4,602 LOC; net +4,824</title></rect>
+<rect x="802.48" y="110.84" width="10.58" height="53.16" fill="#3fb950"><title>2026-12-21: +9,527 / -962 LOC; net +8,565</title></rect>
+<rect x="813.06" y="68.00" width="10.58" height="96.00" fill="#3fb950"><title>2026-12-22: +20,263 / -2,982 LOC; net +17,281</title></rect>
+<rect x="823.64" y="68.00" width="10.58" height="96.00" fill="#3fb950"><title>2026-12-23: +17,827 / -2,359 LOC; net +15,468</title></rect>
+<rect x="834.22" y="126.48" width="10.58" height="37.52" fill="#3fb950"><title>2026-12-24: +7,026 / -980 LOC; net +6,046</title></rect>
+<rect x="844.80" y="128.98" width="10.58" height="35.02" fill="#3fb950"><title>2026-12-25: +6,334 / -691 LOC; net +5,643</title></rect>
+<rect x="855.37" y="122.60" width="10.58" height="41.40" fill="#3fb950"><title>2026-12-26: +7,568 / -897 LOC; net +6,671</title></rect>
+<rect x="865.95" y="113.42" width="10.58" height="50.58" fill="#3fb950"><title>2026-12-27: +16,358 / -8,208 LOC; net +8,150</title></rect>
+<rect x="876.53" y="127.00" width="10.58" height="37.00" fill="#3fb950"><title>2026-12-28: +6,470 / -509 LOC; net +5,961</title></rect>
+<rect x="887.11" y="68.00" width="10.58" height="96.00" fill="#3fb950"><title>2026-12-29: +22,220 / -2,471 LOC; net +19,749</title></rect>
+<rect x="897.69" y="140.07" width="10.58" height="23.93" fill="#3fb950"><title>2026-12-30: +6,837 / -2,981 LOC; net +3,856</title></rect>
+<rect x="908.27" y="68.00" width="10.58" height="96.00" fill="#3fb950"><title>2026-12-31: +52,255 / -30,284 LOC; net +21,971</title></rect>
+<rect x="918.84" y="137.31" width="10.58" height="26.69" fill="#3fb950"><title>2027-01-01: +4,595 / -295 LOC; net +4,300</title></rect>
+<rect x="929.42" y="155.76" width="10.58" height="8.24" fill="#3fb950"><title>2027-01-02: +1,427 / -99 LOC; net +1,328</title></rect>
+<polyline points="67.29,161.53 77.87,159.85 88.45,158.59 99.02,158.87 109.60,159.43 120.18,159.88 130.76,160.15 141.34,160.34 151.92,160.13 162.49,159.39 173.07,159.45 183.65,159.38 194.23,159.43 204.81,159.64 215.39,159.61 225.96,159.53 236.54,159.67 247.12,159.78 257.70,159.78 268.28,159.70 278.86,159.57 289.43,159.54 300.01,155.82 310.59,155.83 321.17,155.84 331.75,155.59 342.33,155.37 352.90,155.15 363.48,154.95 374.06,154.94 384.64,154.57 395.22,154.57 405.80,154.46 416.37,154.08 426.95,153.61 437.53,153.35 448.11,152.27 458.69,152.12 469.27,152.09 479.84,152.28 490.42,152.27 501.00,152.00 511.58,151.74 522.16,151.38 532.73,151.31 543.31,151.15 553.89,150.67 564.47,149.92 575.05,149.23 585.63,148.87 596.20,148.47 606.78,148.38 617.36,150.99 627.94,150.96 638.52,150.92 649.10,150.10 659.67,149.20 670.25,147.62 680.83,147.10 691.41,146.46 701.99,146.06 712.57,144.86 723.14,143.68 733.72,143.25 744.30,140.51 754.88,139.42 765.46,107.12 776.04,106.46 786.61,106.20 797.19,105.39 807.77,103.76 818.35,100.63 828.93,97.82 839.51,96.99 850.08,96.05 860.66,95.02 871.24,93.89 881.82,93.48 892.40,90.23 902.98,89.98 913.55,86.07 924.13,85.43 934.71,85.55" fill="none" stroke="#58a6ff" stroke-width="2"/>
 <text x="24" y="309" font-size="16" font-weight="600">Merged pull requests per day</text>
 <line x1="62" y1="406" x2="940" y2="406" stroke="#6e7681"/>
-<rect x="62.00" y="399.14" width="10.71" height="6.86" fill="#a371f7"><title>2026-10-12: 10 merged PR(s)</title></rect>
-<rect x="72.71" y="394.34" width="10.71" height="11.66" fill="#a371f7"><title>2026-10-13: 17 merged PR(s)</title></rect>
-<rect x="83.41" y="394.34" width="10.71" height="11.66" fill="#a371f7"><title>2026-10-14: 17 merged PR(s)</title></rect>
-<rect x="94.12" y="399.14" width="10.71" height="6.86" fill="#a371f7"><title>2026-10-15: 10 merged PR(s)</title></rect>
-<rect x="104.83" y="401.89" width="10.71" height="4.11" fill="#a371f7"><title>2026-10-16: 6 merged PR(s)</title></rect>
-<rect x="115.54" y="403.26" width="10.71" height="2.74" fill="#a371f7"><title>2026-10-17: 4 merged PR(s)</title></rect>
-<rect x="126.24" y="403.26" width="10.71" height="2.74" fill="#a371f7"><title>2026-10-18: 4 merged PR(s)</title></rect>
-<rect x="136.95" y="399.83" width="10.71" height="6.17" fill="#a371f7"><title>2026-10-19: 9 merged PR(s)</title></rect>
-<rect x="147.66" y="393.66" width="10.71" height="12.34" fill="#a371f7"><title>2026-10-20: 18 merged PR(s)</title></rect>
-<rect x="158.37" y="392.29" width="10.71" height="13.71" fill="#a371f7"><title>2026-10-21: 20 merged PR(s)</title></rect>
-<rect x="169.07" y="397.09" width="10.71" height="8.91" fill="#a371f7"><title>2026-10-22: 13 merged PR(s)</title></rect>
-<rect x="179.78" y="392.29" width="10.71" height="13.71" fill="#a371f7"><title>2026-10-23: 20 merged PR(s)</title></rect>
-<rect x="190.49" y="398.46" width="10.71" height="7.54" fill="#a371f7"><title>2026-10-24: 11 merged PR(s)</title></rect>
-<rect x="201.20" y="399.14" width="10.71" height="6.86" fill="#a371f7"><title>2026-10-25: 10 merged PR(s)</title></rect>
-<rect x="211.90" y="394.34" width="10.71" height="11.66" fill="#a371f7"><title>2026-10-26: 17 merged PR(s)</title></rect>
-<rect x="222.61" y="398.46" width="10.71" height="7.54" fill="#a371f7"><title>2026-10-27: 11 merged PR(s)</title></rect>
-<rect x="233.32" y="400.51" width="10.71" height="5.49" fill="#a371f7"><title>2026-10-28: 8 merged PR(s)</title></rect>
-<rect x="244.02" y="401.20" width="10.71" height="4.80" fill="#a371f7"><title>2026-10-29: 7 merged PR(s)</title></rect>
-<rect x="254.73" y="397.77" width="10.71" height="8.23" fill="#a371f7"><title>2026-10-30: 12 merged PR(s)</title></rect>
-<rect x="265.44" y="398.46" width="10.71" height="7.54" fill="#a371f7"><title>2026-10-31: 11 merged PR(s)</title></rect>
-<rect x="276.15" y="395.03" width="10.71" height="10.97" fill="#a371f7"><title>2026-11-01: 16 merged PR(s)</title></rect>
-<rect x="286.85" y="396.40" width="10.71" height="9.60" fill="#a371f7"><title>2026-11-02: 14 merged PR(s)</title></rect>
-<rect x="297.56" y="391.60" width="10.71" height="14.40" fill="#a371f7"><title>2026-11-03: 21 merged PR(s)</title></rect>
-<rect x="308.27" y="392.97" width="10.71" height="13.03" fill="#a371f7"><title>2026-11-04: 19 merged PR(s)</title></rect>
-<rect x="318.98" y="394.34" width="10.71" height="11.66" fill="#a371f7"><title>2026-11-05: 17 merged PR(s)</title></rect>
-<rect x="329.68" y="389.54" width="10.71" height="16.46" fill="#a371f7"><title>2026-11-06: 24 merged PR(s)</title></rect>
-<rect x="340.39" y="386.11" width="10.71" height="19.89" fill="#a371f7"><title>2026-11-07: 29 merged PR(s)</title></rect>
-<rect x="351.10" y="386.80" width="10.71" height="19.20" fill="#a371f7"><title>2026-11-08: 28 merged PR(s)</title></rect>
-<rect x="361.80" y="389.54" width="10.71" height="16.46" fill="#a371f7"><title>2026-11-09: 24 merged PR(s)</title></rect>
-<rect x="372.51" y="390.91" width="10.71" height="15.09" fill="#a371f7"><title>2026-11-10: 22 merged PR(s)</title></rect>
-<rect x="383.22" y="391.60" width="10.71" height="14.40" fill="#a371f7"><title>2026-11-11: 21 merged PR(s)</title></rect>
-<rect x="393.93" y="392.97" width="10.71" height="13.03" fill="#a371f7"><title>2026-11-12: 19 merged PR(s)</title></rect>
-<rect x="404.63" y="390.91" width="10.71" height="15.09" fill="#a371f7"><title>2026-11-13: 22 merged PR(s)</title></rect>
-<rect x="415.34" y="388.86" width="10.71" height="17.14" fill="#a371f7"><title>2026-11-14: 25 merged PR(s)</title></rect>
-<rect x="426.05" y="390.23" width="10.71" height="15.77" fill="#a371f7"><title>2026-11-15: 23 merged PR(s)</title></rect>
-<rect x="436.76" y="388.17" width="10.71" height="17.83" fill="#a371f7"><title>2026-11-16: 26 merged PR(s)</title></rect>
-<rect x="447.46" y="379.94" width="10.71" height="26.06" fill="#a371f7"><title>2026-11-17: 38 merged PR(s)</title></rect>
-<rect x="458.17" y="391.60" width="10.71" height="14.40" fill="#a371f7"><title>2026-11-18: 21 merged PR(s)</title></rect>
-<rect x="468.88" y="392.97" width="10.71" height="13.03" fill="#a371f7"><title>2026-11-19: 19 merged PR(s)</title></rect>
-<rect x="479.59" y="400.51" width="10.71" height="5.49" fill="#a371f7"><title>2026-11-20: 8 merged PR(s)</title></rect>
-<rect x="490.29" y="399.14" width="10.71" height="6.86" fill="#a371f7"><title>2026-11-21: 10 merged PR(s)</title></rect>
-<rect x="501.00" y="391.60" width="10.71" height="14.40" fill="#a371f7"><title>2026-11-22: 21 merged PR(s)</title></rect>
-<rect x="511.71" y="392.97" width="10.71" height="13.03" fill="#a371f7"><title>2026-11-23: 19 merged PR(s)</title></rect>
-<rect x="522.41" y="386.80" width="10.71" height="19.20" fill="#a371f7"><title>2026-11-24: 28 merged PR(s)</title></rect>
-<rect x="533.12" y="395.03" width="10.71" height="10.97" fill="#a371f7"><title>2026-11-25: 16 merged PR(s)</title></rect>
-<rect x="543.83" y="397.09" width="10.71" height="8.91" fill="#a371f7"><title>2026-11-26: 13 merged PR(s)</title></rect>
-<rect x="554.54" y="384.06" width="10.71" height="21.94" fill="#a371f7"><title>2026-11-27: 32 merged PR(s)</title></rect>
-<rect x="565.24" y="377.20" width="10.71" height="28.80" fill="#a371f7"><title>2026-11-28: 42 merged PR(s)</title></rect>
-<rect x="575.95" y="371.71" width="10.71" height="34.29" fill="#a371f7"><title>2026-11-29: 50 merged PR(s)</title></rect>
-<rect x="586.66" y="384.74" width="10.71" height="21.26" fill="#a371f7"><title>2026-11-30: 31 merged PR(s)</title></rect>
-<rect x="597.37" y="386.80" width="10.71" height="19.20" fill="#a371f7"><title>2026-12-01: 28 merged PR(s)</title></rect>
-<rect x="608.07" y="391.60" width="10.71" height="14.40" fill="#a371f7"><title>2026-12-02: 21 merged PR(s)</title></rect>
-<rect x="618.78" y="393.66" width="10.71" height="12.34" fill="#a371f7"><title>2026-12-03: 18 merged PR(s)</title></rect>
-<rect x="629.49" y="392.97" width="10.71" height="13.03" fill="#a371f7"><title>2026-12-04: 19 merged PR(s)</title></rect>
-<rect x="640.20" y="384.74" width="10.71" height="21.26" fill="#a371f7"><title>2026-12-05: 31 merged PR(s)</title></rect>
-<rect x="650.90" y="336.06" width="10.71" height="69.94" fill="#a371f7"><title>2026-12-06: 102 merged PR(s)</title></rect>
-<rect x="661.61" y="334.00" width="10.71" height="72.00" fill="#a371f7"><title>2026-12-07: 105 merged PR(s)</title></rect>
-<rect x="672.32" y="354.57" width="10.71" height="51.43" fill="#a371f7"><title>2026-12-08: 75 merged PR(s)</title></rect>
-<rect x="683.02" y="366.23" width="10.71" height="39.77" fill="#a371f7"><title>2026-12-09: 58 merged PR(s)</title></rect>
-<rect x="693.73" y="376.51" width="10.71" height="29.49" fill="#a371f7"><title>2026-12-10: 43 merged PR(s)</title></rect>
-<rect x="704.44" y="373.77" width="10.71" height="32.23" fill="#a371f7"><title>2026-12-11: 47 merged PR(s)</title></rect>
-<rect x="715.15" y="357.31" width="10.71" height="48.69" fill="#a371f7"><title>2026-12-12: 71 merged PR(s)</title></rect>
-<rect x="725.85" y="356.63" width="10.71" height="49.37" fill="#a371f7"><title>2026-12-13: 72 merged PR(s)</title></rect>
-<rect x="736.56" y="356.63" width="10.71" height="49.37" fill="#a371f7"><title>2026-12-14: 72 merged PR(s)</title></rect>
-<rect x="747.27" y="355.94" width="10.71" height="50.06" fill="#a371f7"><title>2026-12-15: 73 merged PR(s)</title></rect>
-<rect x="757.98" y="363.49" width="10.71" height="42.51" fill="#a371f7"><title>2026-12-16: 62 merged PR(s)</title></rect>
-<rect x="768.68" y="370.34" width="10.71" height="35.66" fill="#a371f7"><title>2026-12-17: 52 merged PR(s)</title></rect>
-<rect x="779.39" y="373.09" width="10.71" height="32.91" fill="#a371f7"><title>2026-12-18: 48 merged PR(s)</title></rect>
-<rect x="790.10" y="382.00" width="10.71" height="24.00" fill="#a371f7"><title>2026-12-19: 35 merged PR(s)</title></rect>
-<rect x="800.80" y="371.71" width="10.71" height="34.29" fill="#a371f7"><title>2026-12-20: 50 merged PR(s)</title></rect>
-<rect x="811.51" y="365.54" width="10.71" height="40.46" fill="#a371f7"><title>2026-12-21: 59 merged PR(s)</title></rect>
-<rect x="822.22" y="347.71" width="10.71" height="58.29" fill="#a371f7"><title>2026-12-22: 85 merged PR(s)</title></rect>
-<rect x="832.93" y="336.74" width="10.71" height="69.26" fill="#a371f7"><title>2026-12-23: 101 merged PR(s)</title></rect>
-<rect x="843.63" y="359.37" width="10.71" height="46.63" fill="#a371f7"><title>2026-12-24: 68 merged PR(s)</title></rect>
-<rect x="854.34" y="360.06" width="10.71" height="45.94" fill="#a371f7"><title>2026-12-25: 67 merged PR(s)</title></rect>
-<rect x="865.05" y="355.94" width="10.71" height="50.06" fill="#a371f7"><title>2026-12-26: 73 merged PR(s)</title></rect>
-<rect x="875.76" y="355.26" width="10.71" height="50.74" fill="#a371f7"><title>2026-12-27: 74 merged PR(s)</title></rect>
-<rect x="886.46" y="344.29" width="10.71" height="61.71" fill="#a371f7"><title>2026-12-28: 90 merged PR(s)</title></rect>
-<rect x="897.17" y="349.09" width="10.71" height="56.91" fill="#a371f7"><title>2026-12-29: 83 merged PR(s)</title></rect>
-<rect x="907.88" y="362.11" width="10.71" height="43.89" fill="#a371f7"><title>2026-12-30: 64 merged PR(s)</title></rect>
-<rect x="918.59" y="363.49" width="10.71" height="42.51" fill="#a371f7"><title>2026-12-31: 62 merged PR(s)</title></rect>
-<rect x="929.29" y="379.94" width="10.71" height="26.06" fill="#a371f7"><title>2027-01-01: 38 merged PR(s)</title></rect>
+<rect x="62.00" y="399.14" width="10.58" height="6.86" fill="#a371f7"><title>2026-10-12: 10 merged PR(s)</title></rect>
+<rect x="72.58" y="394.34" width="10.58" height="11.66" fill="#a371f7"><title>2026-10-13: 17 merged PR(s)</title></rect>
+<rect x="83.16" y="394.34" width="10.58" height="11.66" fill="#a371f7"><title>2026-10-14: 17 merged PR(s)</title></rect>
+<rect x="93.73" y="399.14" width="10.58" height="6.86" fill="#a371f7"><title>2026-10-15: 10 merged PR(s)</title></rect>
+<rect x="104.31" y="401.89" width="10.58" height="4.11" fill="#a371f7"><title>2026-10-16: 6 merged PR(s)</title></rect>
+<rect x="114.89" y="403.26" width="10.58" height="2.74" fill="#a371f7"><title>2026-10-17: 4 merged PR(s)</title></rect>
+<rect x="125.47" y="403.26" width="10.58" height="2.74" fill="#a371f7"><title>2026-10-18: 4 merged PR(s)</title></rect>
+<rect x="136.05" y="399.83" width="10.58" height="6.17" fill="#a371f7"><title>2026-10-19: 9 merged PR(s)</title></rect>
+<rect x="146.63" y="393.66" width="10.58" height="12.34" fill="#a371f7"><title>2026-10-20: 18 merged PR(s)</title></rect>
+<rect x="157.20" y="392.29" width="10.58" height="13.71" fill="#a371f7"><title>2026-10-21: 20 merged PR(s)</title></rect>
+<rect x="167.78" y="397.09" width="10.58" height="8.91" fill="#a371f7"><title>2026-10-22: 13 merged PR(s)</title></rect>
+<rect x="178.36" y="392.29" width="10.58" height="13.71" fill="#a371f7"><title>2026-10-23: 20 merged PR(s)</title></rect>
+<rect x="188.94" y="398.46" width="10.58" height="7.54" fill="#a371f7"><title>2026-10-24: 11 merged PR(s)</title></rect>
+<rect x="199.52" y="399.14" width="10.58" height="6.86" fill="#a371f7"><title>2026-10-25: 10 merged PR(s)</title></rect>
+<rect x="210.10" y="394.34" width="10.58" height="11.66" fill="#a371f7"><title>2026-10-26: 17 merged PR(s)</title></rect>
+<rect x="220.67" y="398.46" width="10.58" height="7.54" fill="#a371f7"><title>2026-10-27: 11 merged PR(s)</title></rect>
+<rect x="231.25" y="400.51" width="10.58" height="5.49" fill="#a371f7"><title>2026-10-28: 8 merged PR(s)</title></rect>
+<rect x="241.83" y="401.20" width="10.58" height="4.80" fill="#a371f7"><title>2026-10-29: 7 merged PR(s)</title></rect>
+<rect x="252.41" y="397.77" width="10.58" height="8.23" fill="#a371f7"><title>2026-10-30: 12 merged PR(s)</title></rect>
+<rect x="262.99" y="398.46" width="10.58" height="7.54" fill="#a371f7"><title>2026-10-31: 11 merged PR(s)</title></rect>
+<rect x="273.57" y="395.03" width="10.58" height="10.97" fill="#a371f7"><title>2026-11-01: 16 merged PR(s)</title></rect>
+<rect x="284.14" y="396.40" width="10.58" height="9.60" fill="#a371f7"><title>2026-11-02: 14 merged PR(s)</title></rect>
+<rect x="294.72" y="391.60" width="10.58" height="14.40" fill="#a371f7"><title>2026-11-03: 21 merged PR(s)</title></rect>
+<rect x="305.30" y="392.97" width="10.58" height="13.03" fill="#a371f7"><title>2026-11-04: 19 merged PR(s)</title></rect>
+<rect x="315.88" y="394.34" width="10.58" height="11.66" fill="#a371f7"><title>2026-11-05: 17 merged PR(s)</title></rect>
+<rect x="326.46" y="389.54" width="10.58" height="16.46" fill="#a371f7"><title>2026-11-06: 24 merged PR(s)</title></rect>
+<rect x="337.04" y="386.11" width="10.58" height="19.89" fill="#a371f7"><title>2026-11-07: 29 merged PR(s)</title></rect>
+<rect x="347.61" y="386.80" width="10.58" height="19.20" fill="#a371f7"><title>2026-11-08: 28 merged PR(s)</title></rect>
+<rect x="358.19" y="389.54" width="10.58" height="16.46" fill="#a371f7"><title>2026-11-09: 24 merged PR(s)</title></rect>
+<rect x="368.77" y="390.91" width="10.58" height="15.09" fill="#a371f7"><title>2026-11-10: 22 merged PR(s)</title></rect>
+<rect x="379.35" y="391.60" width="10.58" height="14.40" fill="#a371f7"><title>2026-11-11: 21 merged PR(s)</title></rect>
+<rect x="389.93" y="392.97" width="10.58" height="13.03" fill="#a371f7"><title>2026-11-12: 19 merged PR(s)</title></rect>
+<rect x="400.51" y="390.91" width="10.58" height="15.09" fill="#a371f7"><title>2026-11-13: 22 merged PR(s)</title></rect>
+<rect x="411.08" y="388.86" width="10.58" height="17.14" fill="#a371f7"><title>2026-11-14: 25 merged PR(s)</title></rect>
+<rect x="421.66" y="390.23" width="10.58" height="15.77" fill="#a371f7"><title>2026-11-15: 23 merged PR(s)</title></rect>
+<rect x="432.24" y="388.17" width="10.58" height="17.83" fill="#a371f7"><title>2026-11-16: 26 merged PR(s)</title></rect>
+<rect x="442.82" y="379.94" width="10.58" height="26.06" fill="#a371f7"><title>2026-11-17: 38 merged PR(s)</title></rect>
+<rect x="453.40" y="391.60" width="10.58" height="14.40" fill="#a371f7"><title>2026-11-18: 21 merged PR(s)</title></rect>
+<rect x="463.98" y="392.97" width="10.58" height="13.03" fill="#a371f7"><title>2026-11-19: 19 merged PR(s)</title></rect>
+<rect x="474.55" y="400.51" width="10.58" height="5.49" fill="#a371f7"><title>2026-11-20: 8 merged PR(s)</title></rect>
+<rect x="485.13" y="399.14" width="10.58" height="6.86" fill="#a371f7"><title>2026-11-21: 10 merged PR(s)</title></rect>
+<rect x="495.71" y="391.60" width="10.58" height="14.40" fill="#a371f7"><title>2026-11-22: 21 merged PR(s)</title></rect>
+<rect x="506.29" y="392.97" width="10.58" height="13.03" fill="#a371f7"><title>2026-11-23: 19 merged PR(s)</title></rect>
+<rect x="516.87" y="386.80" width="10.58" height="19.20" fill="#a371f7"><title>2026-11-24: 28 merged PR(s)</title></rect>
+<rect x="527.45" y="395.03" width="10.58" height="10.97" fill="#a371f7"><title>2026-11-25: 16 merged PR(s)</title></rect>
+<rect x="538.02" y="397.09" width="10.58" height="8.91" fill="#a371f7"><title>2026-11-26: 13 merged PR(s)</title></rect>
+<rect x="548.60" y="384.06" width="10.58" height="21.94" fill="#a371f7"><title>2026-11-27: 32 merged PR(s)</title></rect>
+<rect x="559.18" y="377.20" width="10.58" height="28.80" fill="#a371f7"><title>2026-11-28: 42 merged PR(s)</title></rect>
+<rect x="569.76" y="371.71" width="10.58" height="34.29" fill="#a371f7"><title>2026-11-29: 50 merged PR(s)</title></rect>
+<rect x="580.34" y="384.74" width="10.58" height="21.26" fill="#a371f7"><title>2026-11-30: 31 merged PR(s)</title></rect>
+<rect x="590.92" y="386.80" width="10.58" height="19.20" fill="#a371f7"><title>2026-12-01: 28 merged PR(s)</title></rect>
+<rect x="601.49" y="391.60" width="10.58" height="14.40" fill="#a371f7"><title>2026-12-02: 21 merged PR(s)</title></rect>
+<rect x="612.07" y="393.66" width="10.58" height="12.34" fill="#a371f7"><title>2026-12-03: 18 merged PR(s)</title></rect>
+<rect x="622.65" y="392.97" width="10.58" height="13.03" fill="#a371f7"><title>2026-12-04: 19 merged PR(s)</title></rect>
+<rect x="633.23" y="384.74" width="10.58" height="21.26" fill="#a371f7"><title>2026-12-05: 31 merged PR(s)</title></rect>
+<rect x="643.81" y="336.06" width="10.58" height="69.94" fill="#a371f7"><title>2026-12-06: 102 merged PR(s)</title></rect>
+<rect x="654.39" y="334.00" width="10.58" height="72.00" fill="#a371f7"><title>2026-12-07: 105 merged PR(s)</title></rect>
+<rect x="664.96" y="354.57" width="10.58" height="51.43" fill="#a371f7"><title>2026-12-08: 75 merged PR(s)</title></rect>
+<rect x="675.54" y="366.23" width="10.58" height="39.77" fill="#a371f7"><title>2026-12-09: 58 merged PR(s)</title></rect>
+<rect x="686.12" y="376.51" width="10.58" height="29.49" fill="#a371f7"><title>2026-12-10: 43 merged PR(s)</title></rect>
+<rect x="696.70" y="373.77" width="10.58" height="32.23" fill="#a371f7"><title>2026-12-11: 47 merged PR(s)</title></rect>
+<rect x="707.28" y="357.31" width="10.58" height="48.69" fill="#a371f7"><title>2026-12-12: 71 merged PR(s)</title></rect>
+<rect x="717.86" y="356.63" width="10.58" height="49.37" fill="#a371f7"><title>2026-12-13: 72 merged PR(s)</title></rect>
+<rect x="728.43" y="356.63" width="10.58" height="49.37" fill="#a371f7"><title>2026-12-14: 72 merged PR(s)</title></rect>
+<rect x="739.01" y="355.94" width="10.58" height="50.06" fill="#a371f7"><title>2026-12-15: 73 merged PR(s)</title></rect>
+<rect x="749.59" y="363.49" width="10.58" height="42.51" fill="#a371f7"><title>2026-12-16: 62 merged PR(s)</title></rect>
+<rect x="760.17" y="370.34" width="10.58" height="35.66" fill="#a371f7"><title>2026-12-17: 52 merged PR(s)</title></rect>
+<rect x="770.75" y="373.09" width="10.58" height="32.91" fill="#a371f7"><title>2026-12-18: 48 merged PR(s)</title></rect>
+<rect x="781.33" y="382.00" width="10.58" height="24.00" fill="#a371f7"><title>2026-12-19: 35 merged PR(s)</title></rect>
+<rect x="791.90" y="371.71" width="10.58" height="34.29" fill="#a371f7"><title>2026-12-20: 50 merged PR(s)</title></rect>
+<rect x="802.48" y="365.54" width="10.58" height="40.46" fill="#a371f7"><title>2026-12-21: 59 merged PR(s)</title></rect>
+<rect x="813.06" y="347.71" width="10.58" height="58.29" fill="#a371f7"><title>2026-12-22: 85 merged PR(s)</title></rect>
+<rect x="823.64" y="336.74" width="10.58" height="69.26" fill="#a371f7"><title>2026-12-23: 101 merged PR(s)</title></rect>
+<rect x="834.22" y="359.37" width="10.58" height="46.63" fill="#a371f7"><title>2026-12-24: 68 merged PR(s)</title></rect>
+<rect x="844.80" y="360.06" width="10.58" height="45.94" fill="#a371f7"><title>2026-12-25: 67 merged PR(s)</title></rect>
+<rect x="855.37" y="355.94" width="10.58" height="50.06" fill="#a371f7"><title>2026-12-26: 73 merged PR(s)</title></rect>
+<rect x="865.95" y="355.26" width="10.58" height="50.74" fill="#a371f7"><title>2026-12-27: 74 merged PR(s)</title></rect>
+<rect x="876.53" y="344.29" width="10.58" height="61.71" fill="#a371f7"><title>2026-12-28: 90 merged PR(s)</title></rect>
+<rect x="887.11" y="349.09" width="10.58" height="56.91" fill="#a371f7"><title>2026-12-29: 83 merged PR(s)</title></rect>
+<rect x="897.69" y="362.11" width="10.58" height="43.89" fill="#a371f7"><title>2026-12-30: 64 merged PR(s)</title></rect>
+<rect x="908.27" y="362.80" width="10.58" height="43.20" fill="#a371f7"><title>2026-12-31: 63 merged PR(s)</title></rect>
+<rect x="918.84" y="373.77" width="10.58" height="32.23" fill="#a371f7"><title>2027-01-01: 47 merged PR(s)</title></rect>
+<rect x="929.42" y="396.40" width="10.58" height="9.60" fill="#a371f7"><title>2027-01-02: 14 merged PR(s)</title></rect>
 <text x="62" y="430" font-size="11">2026-10-12</text>
-<text x="940" y="430" text-anchor="end" font-size="11">2027-01-01</text>
+<text x="940" y="430" text-anchor="end" font-size="11">2027-01-02</text>
 <rect x="690" y="12" width="10" height="10" fill="#3fb950"/><text x="704" y="21" font-size="11">positive net</text>
 <rect x="790" y="12" width="10" height="10" fill="#f85149"/><text x="804" y="21" font-size="11">negative net</text>
 <line x1="890" y1="17" x2="908" y2="17" stroke="#58a6ff" stroke-width="2"/><text x="912" y="21" font-size="11">30d avg</text>
